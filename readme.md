@@ -2,7 +2,7 @@
 
 UTEP **CS 4390 / 5388 Software Project Management** deliverable: a public Living Project Portal for **Damn Parking**, a campus computer-vision concept that turns lot cameras into a live open-stall signal.
 
-This repository is the website source (static HTML/CSS/JS). Each sprint page opens with a presenter brief: the line to say, a figure, and a table. PDF packets stay on the document pages as the source record. The home page does not include a product demo.
+This repository is the website source (static HTML/CSS/JS). The home page opens on the city, cars, and parking lot. That scene is a visualization, and the navigation has no Demo tab. Each sprint page opens with a presenter brief: the line to say, a figure, and a table. PDF packets stay on the document pages as the source record.
 
 ## Run locally
 

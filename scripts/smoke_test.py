@@ -43,6 +43,7 @@ REQUIRED_PAGES = [
 REQUIRED_ASSETS = [
     "assets/css/main.css",
     "assets/js/site.js",
+    "assets/js/parking-scene.js",
     "assets/img/sprint5/mobile-journey.png",
     "assets/img/team/joe-mota.jpg",
     "assets/img/team/saul-burns.jpg",
@@ -71,6 +72,9 @@ REQUIRED_SECTIONS = {
         "Damn Parking",
         "Sprint briefs",
         "Present the sprint",
+        "parking-canvas",
+        "parking-scene.js",
+        "hud-open",
         "/sprint1/index.html",
         "/sprint2/index.html",
         "/sprint3/index.html",
@@ -265,6 +269,7 @@ SMOKE_PATHS = [
     "/sprint5/change-log.html",
     "/assets/css/main.css",
     "/assets/js/site.js",
+    "/assets/js/parking-scene.js",
     "/assets/img/sprint5/mobile-journey.png",
     "/assets/img/team/joe-mota.jpg",
     "/assets/img/team/saul-burns.jpg",
@@ -575,8 +580,10 @@ def check_http_smoke(failures: Failures) -> None:
 
         with urllib.request.urlopen(base + "/index.html", timeout=5) as resp:
             home = resp.read().decode("utf-8", errors="replace")
-        if "parking-scene.js" in home or "parking-canvas" in home:
-            failures.add("index.html still includes the removed lot demo")
+        if "parking-scene.js" not in home or "parking-canvas" not in home:
+            failures.add("index.html is missing the home city and lot scene")
+        if 'href="/demo' in home or ">Demo<" in home:
+            failures.add("index.html adds a Demo tab")
         if "sprint5/index.html" not in home:
             failures.add("index.html does not link the Sprint 5 brief")
     finally:

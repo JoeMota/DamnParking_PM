@@ -25,14 +25,38 @@
     </ul>
   </nav>
 
-  <header class="hero hero-static">
+  <header class="hero">
+    <div class="hero-canvas-wrap">
+      <div id="parking-canvas" role="img" aria-label="Interactive 3D city and parking lot. Drag to look around, scroll to zoom."></div>
+      <div class="hero-gradient" aria-hidden="true"></div>
+    </div>
+
     <div class="hero-content">
-      <p class="hero-kicker">UTEP CS 4390 / 5388 · Living project portal</p>
       <h1 class="hero-brand">Damn Parking</h1>
-      <p class="hero-tagline">Campus parking occupancy from cameras already on the lot. Each sprint opens with a brief a presenter can say out loud.</p>
+      <p class="hero-tagline">Stop circling. See open bays the moment a camera does.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="/sprint5/index.html">Open Sprint 5</a>
         <a class="btn btn-ghost" href="/sprint1/index.html">Start at Sprint 1</a>
+      </div>
+      <p class="hero-orbit-hint">Drag to look around · Scroll to zoom</p>
+    </div>
+
+    <div class="live-hud" aria-label="Live lot status">
+      <div class="hud-cell">
+        <div class="hud-label">Open</div>
+        <div class="hud-value open" id="hud-open">-</div>
+      </div>
+      <div class="hud-cell">
+        <div class="hud-label">Taken</div>
+        <div class="hud-value occ" id="hud-occ">-</div>
+      </div>
+      <div class="hud-cell">
+        <div class="hud-label">Cameras</div>
+        <div class="hud-value">3</div>
+      </div>
+      <div class="hud-cell">
+        <div class="hud-label">Status</div>
+        <div class="hud-value live"><span class="live-dot" aria-hidden="true"></span><span id="hud-event">Live</span></div>
       </div>
     </div>
   </header>
@@ -100,5 +124,6 @@
   </footer>
 
   <script src="/assets/js/site.js"></script>
+  <script type="module" src="/assets/js/parking-scene.js"></script>
 </body>
 </html>
