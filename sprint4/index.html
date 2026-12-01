@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sprint 4 · Damn Parking</title>
+  <link rel="stylesheet" href="/assets/css/main.css" />
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary">
+    <a class="brand" href="/index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Damn Parking
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/about/index.html">About</a></li>
+      <li><a href="/sprint1/index.html">Sprint 1</a></li>
+      <li><a href="/sprint2/index.html">Sprint 2</a></li>
+      <li><a href="/sprint3/index.html">Sprint 3</a></li>
+      <li><a href="/sprint4/index.html">Sprint 4</a></li>
+      <li><a href="/sprint5/index.html">Sprint 5</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Sprint 04 · <span class="status-pill">Live</span></p>
+      <h1>Quality targets</h1>
+      <p class="lede">Sprint 4 answered a different question: how we would know the occupancy numbers are worth trusting. The 538-hour estimate did not grow, and lot onboarding is still outside it.</p>
+      <ul class="subnav">
+        <li><a href="#brief">Presenter brief</a></li>
+        <li><a href="#targets">Targets</a></li>
+        <li><a href="#severity">Severity</a></li>
+      </ul>
+    </div>
+  </header>
+  <div class="lot-strip" aria-hidden="true"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <section class="section" id="brief" style="padding-top:2rem">
+        <p class="brief-kicker">Presenter brief</p>
+        <h2>Say this first</h2>
+        <p class="say-line">Showing an open count is not enough. We set targets for how many stalls the cameras see, how often that count matches a manual check, and how fresh the update is.</p>
+        <p class="brief-help">These targets come from the Sprint 4 quality plan and change log. They are standards we will measure later. They are not test results from a running lot.</p>
+
+        <h3>Key takeaways</h3>
+        <div class="take-grid">
+          <article class="take">
+            <span class="take-kicker">Coverage</span>
+            <h3>See 90% of the stalls we claim</h3>
+            <p>If a monitored lot drops under 90% camera coverage, we stop adding lots and fix the camera angles first. The technical lead owns that call.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Accuracy</span>
+            <h3>Match a manual count 90% of the time</h3>
+            <p>Weekly check: the count on screen versus someone standing in the lot. A whole lot showing the wrong count goes to the sponsor right away.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Freshness</span>
+            <h3>Under two minutes, 95% of the day</h3>
+            <p>Each lot is watched daily. If accuracy or freshness misses, the screen shows a last-updated or stale-data warning before we expand.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Money</span>
+            <h3>Stay inside the $33,780 baseline</h3>
+            <p>The project manager checks spend against that baseline at the end of each sprint, without spending the management reserve to look on track.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">What the estimate missed</span>
+            <h3>Onboarding a lot is extra work</h3>
+            <p>The 538 hours cover the six-story slice. Bringing a new lot online was not in that number. If we include it, the schedule and budget have to be reopened.</p>
+          </article>
+        </div>
+        <p class="brief-help">Sprint retrospectives are not published here. They stay off the portal.</p>
+
+        <figure class="figure" id="targets">
+          <figcaption>Figure 5. The four numbers Sprint 4 will manage to</figcaption>
+          <div class="metric-grid">
+            <article class="metric">
+              <span>Coverage</span>
+              <strong>90%</strong>
+              <p>of stalls visible to cameras, per lot we say we monitor.</p>
+            </article>
+            <article class="metric">
+              <span>Accuracy</span>
+              <strong>90%</strong>
+              <p>of spots match a manual count. Checked weekly.</p>
+            </article>
+            <article class="metric">
+              <span>Freshness</span>
+              <strong>&lt; 2 min</strong>
+              <p>for 95% of the day, measured daily on each lot.</p>
+            </article>
+            <article class="metric">
+              <span>Spend</span>
+              <strong>$33,780</strong>
+              <p>cost baseline. Management reserve stays unspent.</p>
+            </article>
+          </div>
+        </figure>
+
+        <div class="table-wrap" id="severity">
+          <table>
+            <caption>Table 6. How we rank a problem</caption>
+            <thead>
+              <tr><th>Level</th><th>Example</th><th>Start fixing</th><th>Tell the instructor</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Severity 1</td>
+                <td>A filter, label, or layout glitch that still lets someone find parking</td>
+                <td>Next sprint</td>
+                <td>Sprint review</td>
+              </tr>
+              <tr>
+                <td>Severity 2</td>
+                <td>One lot’s camera is down or stale, or the manager dashboard fails</td>
+                <td>Within one business day</td>
+                <td>Next weekly update</td>
+              </tr>
+              <tr>
+                <td>Severity 3</td>
+                <td>The map or list is down, or every lot shows the wrong availability</td>
+                <td>Within the hour</td>
+                <td>As soon as possible</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Table 7. What Sprint 4 added to the project record</caption>
+            <thead>
+              <tr><th>Change</th><th>Why</th><th>What a presenter should not skip</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>CH-01 Coverage target</td>
+                <td>A lot we “monitor” has to actually see the stalls.</td>
+                <td>Miss the target and pause new lots.</td>
+              </tr>
+              <tr>
+                <td>CH-02 Accuracy target</td>
+                <td>Drivers need a count they can trust.</td>
+                <td>It is checked against a person with a clipboard, not against the camera’s own output.</td>
+              </tr>
+              <tr>
+                <td>CH-03 Freshness</td>
+                <td>A stale “4 open” sends someone to a full lot.</td>
+                <td>Under two minutes, 95% of the day.</td>
+              </tr>
+              <tr>
+                <td>CH-04 Stale-data warning</td>
+                <td>Say when the number is unreliable.</td>
+                <td>Warn first, then fix, then expand.</td>
+              </tr>
+              <tr>
+                <td>CH-05 Severity scale</td>
+                <td>Not every bug is a page-the-sponsor event.</td>
+                <td>Three levels, with different clocks.</td>
+              </tr>
+              <tr>
+                <td>CH-06 Onboarding estimate</td>
+                <td>The original 538 hours left this out.</td>
+                <td>Adding lots can change the budget. Sprint 4 did not rewrite the 538.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="contributions">
+        <h2>Contributions and AI</h2>
+        <p>The quality plan and the Sprint 4 change log are Team 1 documents. They name a technical lead for coverage, accuracy, and freshness, and a project manager for the spend check against the $33,780 baseline. They do not assign those titles to a teammate.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. AI disclosure for Sprint 4</caption>
+            <thead>
+              <tr><th>Tool</th><th>Stage</th><th>What was kept or rejected</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>None named in the quality plan or the change log</td>
+                <td>Targets, severity scale, and the six change entries</td>
+                <td>Those documents do not identify an AI tool.</td>
+              </tr>
+              <tr>
+                <td>Cursor</td>
+                <td>Later, when the plan was turned into the tables on this page</td>
+                <td>The 90% coverage, 90% accuracy, and two-minute freshness targets were not changed. The retrospective was not published.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">Damn Parking</div>
+      <p class="footer-meta"><a href="/index.html">Home</a> · Sprint 4 brief</p>
+    </div>
+  </footer>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>

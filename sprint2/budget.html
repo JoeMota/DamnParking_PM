@@ -19,6 +19,8 @@
       <li><a href="/sprint1/index.html">Sprint 1</a></li>
       <li><a href="/sprint2/index.html">Sprint 2</a></li>
       <li><a href="/sprint3/index.html">Sprint 3</a></li>
+      <li><a href="/sprint4/index.html">Sprint 4</a></li>
+      <li><a href="/sprint5/index.html">Sprint 5</a></li>
     </ul>
   </nav>
 
@@ -41,9 +43,67 @@
 
   <main class="page-main">
     <div class="container doc-body with-pdfs">
+      <aside class="presenter-strip">
+        <p><strong>Presenter note.</strong> The ask is $35,469 to build plus $6,000 a year to run. It is not approved money. The split is drawn on the <a href="/sprint2/index.html#brief">Sprint 2 brief</a>.</p>
+      </aside>
       <section class="section" style="padding-top:0">
-        <h2>Budget at a glance</h2>
-        <p>This one-pager is an <strong>approval request</strong>, not approved funding or actual spending. It assumes four people at 20 productive hours per week, a $60 loaded labor rate, and limited build and operating service costs. Expected effort is 538 hours from the Estimation Appendix.</p>
+        <h2>What this request is</h2>
+        <p>Proposed build funding is <strong>$35,469</strong>, plus <strong>$6,000</strong> per operating year. This is an approval request. It is not approved funding and it is not money already spent. The new allowances, fees, risk chances, and reserves are illustrative assumptions. Date: October 5, 2026.</p>
+        <h2>Assumptions and who answers for them</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. Cost-driving assumptions</caption>
+            <thead>
+              <tr><th>Assumption</th><th>Why it changes the cost</th><th>Owner</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Six-story slice. Larger launch waits.</td><td>Limits features, locations, and rollout.</td><td>Project manager</td></tr>
+              <tr><td>Existing cameras and an occupancy feed.</td><td>Skips installation. Access fees can still appear.</td><td>Sponsor / technical lead</td></tr>
+              <tr><td>4 people × 20 productive hours a week.</td><td>Sets capacity and how much coordination costs.</td><td>Project manager</td></tr>
+              <tr><td>$500 for build services. $500 a month to operate.</td><td>Data, maps, hosting, and support.</td><td>Technical lead</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>Staffing for 538 hours</h2>
+        <p>Function points give 340–640 hours. Story points give 360–680. The PERT expected value is 538 hours, which is 4.138 FTE-months at 130 productive hours a month. Four people at 20 hours a week finish that in 6.73 weeks. Loaded labor is $60 per productive hour, or $7,800 per FTE-month.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. Hours by role</caption>
+            <thead>
+              <tr><th>Role</th><th>Month 1</th><th>Month 2</th><th>Total hours</th><th>FTE-months</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Developer</td><td>200</td><td>123</td><td>323</td><td>2.485</td></tr>
+              <tr><td>Quality assurance</td><td>50</td><td>40</td><td>90</td><td>0.692</td></tr>
+              <tr><td>DevOps / data</td><td>40</td><td>20</td><td>60</td><td>0.462</td></tr>
+              <tr><td>Project manager</td><td>30</td><td>35</td><td>65</td><td>0.500</td></tr>
+              <tr><td>Total</td><td>320</td><td>218</td><td>538</td><td>4.138</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Thirty-three hours that the worksheet had not assigned were put on development so the roles add to 538. FTE-months are hours divided by 130, rounded on their own. Month 1 is four weeks. Month 2 is 2.725 weeks. Coordination is already inside these hours. It is not added again.</p>
+        <h2>Build cost and a year of operations</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. How the request is built up</caption>
+            <thead>
+              <tr><th>Line</th><th>Basis</th><th>Amount</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Loaded labor</td><td>538 hours × $60</td><td>$32,280</td></tr>
+              <tr><td>Build services / tools</td><td>2 months × $250</td><td>$500</td></tr>
+              <tr><td>Base build estimate</td><td>Labor plus non-labor</td><td>$32,780</td></tr>
+              <tr><td>Contingency reserve</td><td>Named risks below. Project manager controls it.</td><td>$1,000</td></tr>
+              <tr><td>Proposed cost baseline</td><td>Base plus contingency</td><td>$33,780</td></tr>
+              <tr><td>Management reserve</td><td>5% of the baseline. Sponsor controls it.</td><td>$1,689</td></tr>
+              <tr><td>Total build request</td><td>Baseline plus management reserve</td><td>$35,469</td></tr>
+              <tr><td>Annual operating cost</td><td>Hosting, data, maps, support: $500 × 12</td><td>$6,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>Risk reserves and when the money would be spent</h2>
+        <p>Named fee risks, as expected monetary value: data access 40% × $1,500 = $600; map upgrade 30% × $1,000 = $300; test service 20% × $500 = $100. Those three sum to the $1,000 contingency. Development rework is already inside the effort range. The 5% management reserve is for costs the baseline did not name.</p>
+        <p>Base spend, before reserves: month 1 $19,450 and month 2 $13,330, totaling $32,780. Reserves stay unspent until they are needed. Labor is 98.5% of the base. The two estimating methods differ by 12.7% at their middles. No sponsor cap is recorded. First-year funding, if reserves and operations are both counted, is $41,469. The ROI page uses $38,280 and leaves out the $500 build allowance and the reserves. Do not quote that ROI as the return on this full request.</p>
       </section>
 
       <section class="pdf-panel" id="budget-pdf" aria-label="Budget One Pager PDF">

@@ -18,7 +18,9 @@
       <li><a href="/about/index.html">About</a></li>
       <li><a href="/sprint1/index.html">Sprint 1</a></li>
       <li><a href="/sprint2/index.html">Sprint 2</a></li>
-      <li><a href="/sprint3/index.html" aria-current="page">Sprint 3</a></li>
+      <li><a href="/sprint3/index.html">Sprint 3</a></li>
+      <li><a href="/sprint4/index.html">Sprint 4</a></li>
+      <li><a href="/sprint5/index.html">Sprint 5</a></li>
     </ul>
   </nav>
 
@@ -26,8 +28,9 @@
     <div class="container">
       <p class="eyebrow">Sprint 03 · <span class="status-pill">Live</span></p>
       <h1>Competitor field research</h1>
-      <p class="lede">Sprint 3 adds competitor classification, interview evidence, and a change log. Six interviews are in the packet. The remaining interviews and competitor tests are still in progress. Scope and cost estimates from Sprint 2 are unchanged.</p>
+      <p class="lede">We classified the alternatives students already use and narrowed who we should talk to next. Scope and the Sprint 2 cost figures did not move.</p>
       <ul class="subnav">
+        <li><a href="#brief">Presenter brief</a></li>
         <li><a href="/sprint3/competitor-research.html">Competitor Research</a></li>
         <li><a href="/sprint3/change-log.html">Change Log</a></li>
       </ul>
@@ -37,30 +40,163 @@
 
   <main class="page-main">
     <div class="container">
-      <section class="section" style="padding-top:2rem">
-        <h2>Sprint 3 documents</h2>
-        <p class="doc-body">Each page opens the deliverable in a scrollable viewer. Use the download button when you need a copy for review.</p>
-        <div class="tile-grid">
-          <a class="tile" href="/sprint3/competitor-research.html">
-            <span class="tile-num">01 · Research</span>
-            <h3>Competitor Field Research</h3>
-            <p>Landscape, comparison matrix, six testable assumptions, interview evidence, and the revised target-user note.</p>
-            <span class="tile-arrow">View PDF →</span>
-          </a>
-          <a class="tile" href="/sprint3/change-log.html">
-            <span class="tile-num">02 · Changes</span>
-            <h3>Change Log</h3>
-            <p>What the field study changed in planning through October 20, 2026, and what it left in place.</p>
-            <span class="tile-arrow">View PDF →</span>
-          </a>
+      <section class="section" id="brief" style="padding-top:2rem">
+        <p class="brief-kicker">Presenter brief</p>
+        <h2>Say this first</h2>
+        <p class="say-line">Nobody we studied shows live campus availability. ParkMobile takes payment. Miner Metro is a shuttle. The real competitor is arriving early and circling.</p>
+        <p class="brief-help">Six of eight planned interviews are in the packet, dated through October 20, 2026. The sample cannot prove campus-wide demand. Assumptions A-01 through A-06 are questions to test, not findings.</p>
+
+        <h3>Key takeaways</h3>
+        <div class="take-grid">
+          <article class="take">
+            <span class="take-kicker">Landscape</span>
+            <h3>No direct competitor is confirmed</h3>
+            <p>ParkMobile is a provisional indirect alternative. Interviews show people paying for a meter, including downtown and in San Francisco. Those 15-minute searches are not UTEP times.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Shuttle evidence</span>
+            <h3>Parking is part of the reason, not the only one</h3>
+            <p>One student moved to a remote permit and Miner Metro after delays and late marks, and named permit cost as the main reason. Another student has no car, so availability is not a current need.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Who we build for first</span>
+            <h3>Drivers who already struggle</h3>
+            <p>One driver still searched about 15 minutes after leaving earlier. Another found a familiar lot in about three minutes. That contrast is why the first audience is people with an ongoing problem.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">What did not change</span>
+            <h3>Same slice, same dollars</h3>
+            <p>340–680 team hours, 538 expected, $32,280 expected labor. Narrowing the audience changes the research focus. It does not change scope, cost, or schedule.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Risks to mention</span>
+            <h3>Habits, and people who don’t need this</h3>
+            <p>CR-01, owned by Saul: a routine that already works may beat the app. CR-02, owned by Joe: a tester with no car or no campus parking task is not evidence of demand. Neither risk has a measured chance.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">October 20, then the packet</span>
+            <h3>Eight interviews are in the file. Teardowns are not.</h3>
+            <p>The October 20 log said six interviews were in and the rest were still in progress. The same PDF now includes P07 and P08, dated October 17, with David’s memo on October 20. Competitor teardown records are still absent. That later read does not rewrite the October 20 decisions.</p>
+          </article>
+        </div>
+
+        <figure class="figure">
+          <figcaption>Figure 4. Where the alternatives sit</figcaption>
+          <div class="lanes">
+            <div class="lane">
+              <h3>Direct</h3>
+              <p class="empty">None confirmed</p>
+              <p>Nothing in this study already shows live UTEP stall availability.</p>
+            </div>
+            <div class="lane">
+              <h3>Indirect</h3>
+              <p>ParkMobile, provisional: pay for a meter. Miner Metro: reach campus without hunting a close stall. Permit price can matter more than the hunt.</p>
+            </div>
+            <div class="lane">
+              <h3>Status quo</h3>
+              <p>Arrive early. Circle. Accept a longer walk. These are the behaviors Damn Parking has to beat.</p>
+            </div>
+          </div>
+        </figure>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Table 4. Assumptions we wrote down, and have not validated</caption>
+            <thead>
+              <tr><th>ID</th><th>What we would need to show</th><th>Status in this sprint</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>A-01</td><td>Campus searches cost students real time</td><td>Asked. Not established for the campus.</td></tr>
+              <tr><td>A-02</td><td>Existing apps still miss live availability</td><td>Payment use supports the question. Local app features untested.</td></tr>
+              <tr><td>A-03</td><td>Some students ride Miner Metro partly to avoid parking</td><td>Qualified. Cost was the lead reason in one case. Not true of every rider.</td></tr>
+              <tr><td>A-04</td><td>People keep early arrival and circling even when it costs time</td><td>Reported as habit. Not measured against the app.</td></tr>
+              <tr><td>A-05</td><td>Switching means beating worries about trust and routine</td><td>Listed. No switch to Damn Parking observed.</td></tr>
+              <tr><td>A-06</td><td>Thin lot coverage makes the product less useful</td><td>Listed. Coverage was not tested.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Table 5. What Sprint 3 changed in the plan</caption>
+            <thead>
+              <tr><th>Decision</th><th>Evidence we can point to</th><th>Left alone</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>No direct competitor yet</td>
+                <td>ParkMobile interviews are about payment. Status quo is still circling.</td>
+                <td>We did not declare the market empty.</td>
+              </tr>
+              <tr>
+                <td>First audience is struggling campus drivers</td>
+                <td>A 15-minute search versus a 3-minute familiar-lot search. Shuttle users may care more about permit price or may not drive.</td>
+                <td>Sprint 2 scope, hours, and labor cost.</td>
+              </tr>
+              <tr>
+                <td>Two candidate risks</td>
+                <td>CR-01 routines (Saul). CR-02 no current parking task (Joe).</td>
+                <td>No likelihood number. Sprint 2 risk register not rewritten.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="contributions">
+        <h2>Contributions and AI</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. Who owns the Sprint 3 evidence</caption>
+            <thead>
+              <tr><th>Member</th><th>Owns</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Saul Burns</td><td>ParkMobile interviews P01 and P02, that contradiction memo, and candidate risk CR-01.</td></tr>
+              <tr><td>Joe Mota</td><td>Miner Metro interviews P03 and P04, that contradiction memo, and candidate risk CR-02.</td></tr>
+              <tr><td>Kevin Llamas</td><td>Status-quo interviews P05 and P06, and that contradiction memo.</td></tr>
+              <tr><td>David Vasquez</td><td>Interviews P07 and P08, and the October 20 cross-category memo.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. AI disclosure for Sprint 3</caption>
+            <thead>
+              <tr><th>Tool</th><th>Stage</th><th>What was kept or rejected</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>None named in the field-study PDF or the October 20 change log</td>
+                <td>Interviews, memos, and the change log</td>
+                <td>The packets do not identify an AI tool. Interview answers stay attributed to the participants.</td>
+              </tr>
+              <tr>
+                <td>Cursor</td>
+                <td>Later, for the portal summary and the note that P07 and P08 are in the file</td>
+                <td>The October 20 wording was kept as history. Teardown tests were not marked complete. Sprint 2 cost figures were not changed. P07 was not upgraded into a confirmed campus competitor.</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
       <section class="section">
-        <h2>Change log</h2>
-        <ul>
-          <li><strong>2026-10-20:</strong> Published the Competitor Field Research packet and Sprint 3 Change Log. No direct competitor is confirmed. The initial audience narrows to campus drivers who regularly struggle to find parking. Scope and cost estimates stay at the Sprint 2 figures.</li>
-        </ul>
+        <h2>Source packets</h2>
+        <div class="tile-grid">
+          <a class="tile" href="/sprint3/competitor-research.html">
+            <span class="tile-num">01 · Research</span>
+            <h3>Competitor Field Research</h3>
+            <p>Matrix, six assumptions, interview log, and the audience note.</p>
+            <span class="tile-arrow">Open packet</span>
+          </a>
+          <a class="tile" href="/sprint3/change-log.html">
+            <span class="tile-num">02 · Changes</span>
+            <h3>Change Log</h3>
+            <p>What the field study changed through October 20, and what it held.</p>
+            <span class="tile-arrow">Open packet</span>
+          </a>
+        </div>
       </section>
     </div>
   </main>
@@ -68,7 +204,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">Damn Parking</div>
-      <p class="footer-meta"><a href="/index.html">Home</a> · Sprint 3</p>
+      <p class="footer-meta"><a href="/index.html">Home</a> · Sprint 3 brief</p>
     </div>
   </footer>
   <script src="/assets/js/site.js"></script>

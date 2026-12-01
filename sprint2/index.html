@@ -17,8 +17,10 @@
       <li><a href="/index.html">Home</a></li>
       <li><a href="/about/index.html">About</a></li>
       <li><a href="/sprint1/index.html">Sprint 1</a></li>
-      <li><a href="/sprint2/index.html" aria-current="page">Sprint 2</a></li>
+      <li><a href="/sprint2/index.html">Sprint 2</a></li>
       <li><a href="/sprint3/index.html">Sprint 3</a></li>
+      <li><a href="/sprint4/index.html">Sprint 4</a></li>
+      <li><a href="/sprint5/index.html">Sprint 5</a></li>
     </ul>
   </nav>
 
@@ -26,8 +28,9 @@
     <div class="container">
       <p class="eyebrow">Sprint 02 · <span class="status-pill">Live</span></p>
       <h1>Estimation and business case</h1>
-      <p class="lede">Sprint 2 sizes the Live Parking Monitoring slice, frames the go or no-go case, and publishes budget, ROI, and change-log documents with on-page PDF viewers.</p>
+      <p class="lede">We priced one slice, Live Parking Monitoring, and recommended more validation before anyone builds it. These hours are a plan, not time we already spent.</p>
       <ul class="subnav">
+        <li><a href="#brief">Presenter brief</a></li>
         <li><a href="/sprint2/business-case.html">Business Case</a></li>
         <li><a href="/sprint2/estimation.html">Estimation</a></li>
         <li><a href="/sprint2/budget.html">Budget One Pager</a></li>
@@ -40,49 +43,189 @@
 
   <main class="page-main">
     <div class="container">
-      <section class="section" style="padding-top:2rem">
-        <h2>Sprint 2 documents</h2>
-        <p class="doc-body">Each page opens the deliverable in a scrollable viewer. Use the download button when you need a copy for review.</p>
-        <div class="tile-grid">
-          <a class="tile" href="/sprint2/business-case.html">
-            <span class="tile-num">01 · Case</span>
-            <h3>Business Case</h3>
-            <p>Need, scoped slice, feasibility, and recommendation for Live Parking Monitoring.</p>
-            <span class="tile-arrow">View PDF →</span>
-          </a>
-          <a class="tile" href="/sprint2/estimation.html">
-            <span class="tile-num">02 · Estimation</span>
-            <h3>Estimation Appendix</h3>
-            <p>Function-point and story-point range for the six-story slice, plus supporting worksheets.</p>
-            <span class="tile-arrow">View PDF →</span>
-          </a>
-          <a class="tile" href="/sprint2/budget.html">
-            <span class="tile-num">03 · Budget</span>
-            <h3>Budget One Pager</h3>
-            <p>Proposed build funding, staffing by month, and operating-cost assumptions.</p>
-            <span class="tile-arrow">View PDF →</span>
-          </a>
-          <a class="tile" href="/sprint2/roi.html">
-            <span class="tile-num">04 · ROI</span>
-            <h3>ROI Analysis</h3>
-            <p>Hypothetical recovery scenarios for the limited slice; no measured monetary benefit yet.</p>
-            <span class="tile-arrow">View PDF →</span>
-          </a>
-          <a class="tile" href="/sprint2/change-log.html">
-            <span class="tile-num">05 · Changes</span>
-            <h3>Change Log</h3>
-            <p>What revised from Sprint 1 into the Sprint 2 estimate, budget, and case documents.</p>
-            <span class="tile-arrow">View PDF →</span>
-          </a>
+      <section class="section" id="brief" style="padding-top:2rem">
+        <p class="brief-kicker">Presenter brief</p>
+        <h2>Say this first</h2>
+        <p class="say-line">The slice we estimated is six stories and about 538 team hours. That is a classroom plan at $60 an hour, not an approved budget and not a forecast that anyone will pay.</p>
+        <p class="brief-help">We kept the Sprint 1 charter as the outer fence, then estimated a smaller slice that assumes an occupancy feed already exists. Camera installation, a new vision model, payments, reservations, and enforcement stay out.</p>
+
+        <h3>Key takeaways</h3>
+        <div class="take-grid">
+          <article class="take">
+            <span class="take-kicker">Business case</span>
+            <h3>Validate the slice. Don’t launch the network.</h3>
+            <p>Three options: keep circling, build the six-story slice, or fund a 10–15 lot camera launch. We recommend the middle option as a test, not a go-build decision.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Estimation</span>
+            <h3>Two methods, one shared guess</h3>
+            <p>Function points land at 340–640 hours. Story points land at 360–680. The middles differ by about 13%. Both use assumed rates and the same 40-hour integration allowance, so agreement is a cross-check, not proof.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Budget one pager</span>
+            <h3>The ask is $35,469 to build</h3>
+            <p>$32,280 labor, $500 tools, $1,000 contingency, and a $1,689 sponsor reserve. Running it is another $6,000 a year, assumed. None of that money is approved or spent.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">ROI analysis</span>
+            <h3>Sixteen accounts to break even, on paper</h3>
+            <p>At $32,280 labor and $500 a month to operate, a $200 fee needs 16 paying operator accounts for a year. Five accounts loses about $26,280. Nobody has agreed to pay. Time saved is not counted as cash.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Change log</span>
+            <h3>Smaller scope, one staffing baseline</h3>
+            <p>Four people at 20 hours a week replaced a five-person, 30-hour worksheet. The 60-camera concept is future work. The ROI figure does not include the new reserves, so don’t quote it as the return on $35,469.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Starter and activity</span>
+            <h3>Comparables said stay small</h3>
+            <p>Damnlines, ParkNav, and BestParking all struggled with data and scale. We copied the lesson: use cameras you already have, and don’t expand lots before the first slice works.</p>
+          </article>
+        </div>
+
+        <figure class="figure">
+          <figcaption>Figure 2. Planning effort for the six-story slice, October 5, 2026</figcaption>
+          <div class="range-chart" role="img" aria-label="Team hours from 340 to 680. Expected value 538 hours.">
+            <div class="range-track">
+              <div class="range-fill"></div>
+              <div class="range-mark" style="left:58.2%"><span>538 h expected</span></div>
+            </div>
+            <div class="range-labels"><span>340 h low</span><span>680 h high</span></div>
+          </div>
+          <p class="muted" style="margin:0.9rem 0 0">PERT uses optimistic 340, most likely 552 from the story-point middle, and pessimistic 680. At 80 team hours a week that is 4.25 to 8.5 weeks, expected 6.73.</p>
+        </figure>
+
+        <figure class="figure">
+          <figcaption>Figure 3. Where the $35,469 build request goes</figcaption>
+          <div class="stack" aria-hidden="true">
+            <i class="labor"></i>
+            <i class="services"></i>
+            <i class="contingency"></i>
+            <i class="reserve"></i>
+          </div>
+          <ul class="legend">
+            <li><i class="swatch" style="background:#171a20"></i>Labor $32,280</li>
+            <li><i class="swatch" style="background:#8e8e8e"></i>Tools $500</li>
+            <li><i class="swatch" style="background:#e0a100"></i>Contingency $1,000</li>
+            <li><i class="swatch" style="background:#cc0000"></i>Management reserve $1,689</li>
+          </ul>
+        </figure>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Table 2. The six stories inside the estimate</caption>
+            <thead>
+              <tr><th>Story</th><th>Priority</th><th>Points</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Find nearby lots</td><td>Must</td><td>6</td></tr>
+              <tr><td>Compare live availability</td><td>Must</td><td>8</td></tr>
+              <tr><td>See a lot’s open-space count</td><td>Must</td><td>7</td></tr>
+              <tr><td>Review patterns and possible misuse</td><td>Must</td><td>5</td></tr>
+              <tr><td>Filter by distance, type, and cost</td><td>Should</td><td>3</td></tr>
+              <tr><td>Get directions to a selected lot</td><td>Could</td><td>3</td></tr>
+              <tr><td>All six, including Should and Could</td><td></td><td>32</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Table 3. What each Sprint 2 packet is for</caption>
+            <thead>
+              <tr><th>Packet</th><th>Number to remember</th><th>What not to claim</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="/sprint2/business-case.html">Business case</a></td>
+                <td>Continue validation of the limited slice</td>
+                <td>That search time is already reduced</td>
+              </tr>
+              <tr>
+                <td><a href="/sprint2/estimation.html">Estimation appendix and worksheets</a></td>
+                <td>340–680 h, expected 538 h</td>
+                <td>That the rates were measured on this team</td>
+              </tr>
+              <tr>
+                <td><a href="/sprint2/budget.html">Budget one pager</a></td>
+                <td>$35,469 build request, plus $6,000 a year</td>
+                <td>That a sponsor approved it</td>
+              </tr>
+              <tr>
+                <td><a href="/sprint2/roi.html">ROI analysis</a></td>
+                <td>16 accounts at $200/month to break even</td>
+                <td>That operators will buy, or that this is the return on the full request</td>
+              </tr>
+              <tr>
+                <td><a href="/sprint2/change-log.html">Change log</a></td>
+                <td>Four people × 20 h/week. Dated October 5, 2026</td>
+                <td>That departure reports and predictions are in the 538 hours</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="contributions">
+        <h2>Contributions and AI</h2>
+        <p>Sprint 2 was a team estimate. The October 5 packets are signed Team 1. They do not split the business case, appendix, budget, or ROI by person. The Lesson 9 activity says the individual estimation memo is each person’s own writing, without AI. That memo is not on this portal.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. AI disclosure for Sprint 2</caption>
+            <thead>
+              <tr><th>Tool</th><th>Stage</th><th>What was kept or rejected</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>None named in the Sprint 2 PDFs</td>
+                <td>The estimate, budget, ROI, and change log</td>
+                <td>Those packets do not identify an AI tool. This page does not invent one.</td>
+              </tr>
+              <tr>
+                <td>Cursor</td>
+                <td>Later, when the PDFs were turned into the readable pages and the presenter brief</td>
+                <td>Hours, dollars, and story points were copied from the October 5 documents. The draft did not recalculate the 538 hours, did not treat the ROI scenarios as demand, and did not move departure sharing into the slice.</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
       <section class="section">
-        <h2>Change log</h2>
-        <ul>
-          <li><strong>2026-10-06:</strong> Published Business Case, Estimation Appendix, Budget One Pager, ROI Analysis, and Change Log with on-page viewers and downloads.</li>
-          <li><strong>2026-10-01:</strong> Opened Sprint 2 portal pages with Project Estimation Starter and Lesson 9 Part 2 Estimation Activity worksheets.</li>
-        </ul>
+        <h2>Source packets</h2>
+        <p>The worksheets dated the first estimate September 29. The consolidated case, budget, ROI, and change log are October 5.</p>
+        <div class="tile-grid">
+          <a class="tile" href="/sprint2/business-case.html">
+            <span class="tile-num">01 · Case</span>
+            <h3>Business Case</h3>
+            <p>Need, options, and the recommendation to validate before building.</p>
+            <span class="tile-arrow">Open packet</span>
+          </a>
+          <a class="tile" href="/sprint2/estimation.html">
+            <span class="tile-num">02 · Estimation</span>
+            <h3>Estimation</h3>
+            <p>Appendix plus the starter and the Lesson 9 activity.</p>
+            <span class="tile-arrow">Open packet</span>
+          </a>
+          <a class="tile" href="/sprint2/budget.html">
+            <span class="tile-num">03 · Budget</span>
+            <h3>Budget One Pager</h3>
+            <p>Staffing by month and the build request.</p>
+            <span class="tile-arrow">Open packet</span>
+          </a>
+          <a class="tile" href="/sprint2/roi.html">
+            <span class="tile-num">04 · ROI</span>
+            <h3>ROI Analysis</h3>
+            <p>Break-even tests. Not a revenue forecast.</p>
+            <span class="tile-arrow">Open packet</span>
+          </a>
+          <a class="tile" href="/sprint2/change-log.html">
+            <span class="tile-num">05 · Changes</span>
+            <h3>Change Log</h3>
+            <p>What moved between the charter and this estimate.</p>
+            <span class="tile-arrow">Open packet</span>
+          </a>
+        </div>
       </section>
     </div>
   </main>
@@ -90,7 +233,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">Damn Parking</div>
-      <p class="footer-meta"><a href="/index.html">Home</a> · Sprint 2</p>
+      <p class="footer-meta"><a href="/index.html">Home</a> · Sprint 2 brief</p>
     </div>
   </footer>
   <script src="/assets/js/site.js"></script>

@@ -19,6 +19,8 @@
       <li><a href="/sprint1/index.html">Sprint 1</a></li>
       <li><a href="/sprint2/index.html">Sprint 2</a></li>
       <li><a href="/sprint3/index.html">Sprint 3</a></li>
+      <li><a href="/sprint4/index.html">Sprint 4</a></li>
+      <li><a href="/sprint5/index.html">Sprint 5</a></li>
     </ul>
   </nav>
 
@@ -41,9 +43,63 @@
 
   <main class="page-main">
     <div class="container doc-body with-pdfs">
+      <aside class="presenter-strip">
+        <p><strong>Presenter note.</strong> At $200 a month and $500 to operate, 16 paying operator accounts would barely break even in year one. Nobody has agreed to pay. Context is on the <a href="/sprint2/index.html#brief">Sprint 2 brief</a>.</p>
+      </aside>
       <section class="section" style="padding-top:0">
-        <h2>Analysis basis</h2>
-        <p>Expected one-time development labor is about <strong>$32,280</strong> (340 to 680 hours at $60/hour). The scenarios below are planning tests for what recovery might require, not research findings or agreed pricing.</p>
+        <h2>What this analysis can and cannot say</h2>
+        <p>No customer price, adoption level, operating budget, or measured dollar benefit has been established. An actual ROI forecast cannot be calculated yet. The scenarios are hypothetical planning tests. They are not research findings and they are not agreed prices. Date: October 5, 2026.</p>
+        <p>One-time development labor is $20,400–$40,800. The expected value is $32,280. That is 340–680 hours, expected 538, at $60 an hour. The future 10–15 lot, 60-camera deployment is outside this model. The model looks at 12 months after a launch. That horizon is an assumption.</p>
+        <h2>The formula</h2>
+        <p>Let D be development cost, C monthly operating cost, and R monthly revenue. First-year cost is D + 12C. First-year net benefit is 12R − (D + 12C). Simple ROI is that net benefit divided by the first-year cost. The model ignores discounting, taxes, and financing. Operating cost has to include support, hosting, data access, map fees, and maintenance, without counting loaded development labor a second time.</p>
+        <p>For a subscription a lot operator might pay, R = N × P. N is the number of paying operator accounts. P is the monthly fee. An account is a contract, not a camera and not a lot. No operator has agreed to pay.</p>
+        <h2>Break-even before operating cost</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. Monthly recovery of development labor, before operating cost</caption>
+            <thead>
+              <tr><th>Development labor</th><th>Needed each month (D ÷ 12)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Low: $20,400</td><td>$1,700</td></tr>
+              <tr><td>Expected: $32,280</td><td>$2,690</td></tr>
+              <tr><td>High: $40,800</td><td>$3,400</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>With a monthly operating cost C, required revenue is D ÷ 12 + C. Zero operating cost is only a lower bound. It is not a claim that commercial operation is free.</p>
+        <h2>Illustrative subscriptions</h2>
+        <p>Illustration only: D = $32,280 and C = $500 a month. The $500 is a sensitivity input, not a vendor quote. First-year cost is $38,280. Break-even revenue is $3,190 a month. Account counts are rounded up.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. Accounts needed to cover the first year</caption>
+            <thead>
+              <tr><th>Hypothetical monthly fee</th><th>Accounts for first-year break-even</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>$100</td><td>32</td></tr>
+              <tr><td>$200</td><td>16</td></tr>
+              <tr><td>$300</td><td>11</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. At $200 a month, if every account pays all year</caption>
+            <thead>
+              <tr><th>Paying accounts</th><th>Annual revenue</th><th>Net benefit</th><th>Simple ROI</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>5</td><td>$12,000</td><td>−$26,280</td><td>−68.7%</td></tr>
+              <tr><td>10</td><td>$24,000</td><td>−$14,280</td><td>−37.3%</td></tr>
+              <tr><td>16</td><td>$38,400</td><td>$120</td><td>0.3%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The model assumes no churn, no discounts, and no missed payments. If accounts arrive gradually, first-year revenue is lower. These counts do not show that the limited slice can serve that many operators.</p>
+        <h2>What would move the answer</h2>
+        <p>At the expected development cost and a $200 fee, operating costs of $0, $500, and $1,000 a month need 14, 16, and 19 paying accounts. At $500 a month to operate, the low-to-high development range needs 11–20 accounts. Time saved and less frustration may matter to a driver. They are not cash revenue in this model. A social-benefit model would need measured time saved, how many visits are affected, and a justified value of time, kept separate from operator cash.</p>
+        <p>Still needed before anyone treats these scenarios as attainable: who would buy and at what price, access and service quotes, recurring support effort, how much of the campus the slice can cover, when customers would actually start paying, and a representative check of accuracy and usability.</p>
       </section>
 
       <section class="pdf-panel" id="roi-pdf" aria-label="ROI Analysis PDF">

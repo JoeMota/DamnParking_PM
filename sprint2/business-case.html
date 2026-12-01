@@ -19,6 +19,8 @@
       <li><a href="/sprint1/index.html">Sprint 1</a></li>
       <li><a href="/sprint2/index.html">Sprint 2</a></li>
       <li><a href="/sprint3/index.html">Sprint 3</a></li>
+      <li><a href="/sprint4/index.html">Sprint 4</a></li>
+      <li><a href="/sprint5/index.html">Sprint 5</a></li>
     </ul>
   </nav>
 
@@ -41,9 +43,65 @@
 
   <main class="page-main">
     <div class="container doc-body with-pdfs">
+      <aside class="presenter-strip">
+        <p><strong>Presenter note.</strong> Recommend validating the six-story slice before a camera launch. The 538 expected hours are a plan, not time already worked. Figures and the story table are on the <a href="/sprint2/index.html#brief">Sprint 2 brief</a>.</p>
+      </aside>
       <section class="section" style="padding-top:0">
-        <h2>Why this document matters</h2>
-        <p>Damn Parking targets uncertainty about campus parking availability. This Sprint 2 business case covers the <strong>Live Parking Monitoring</strong> slice, not a full commercial launch. It uses the estimation range and budget assumptions to support a team go or no-go decision. Estimated implementation hours are planning figures, not hours already worked in Sprint 2.</p>
+        <h2>Purpose and business need</h2>
+        <p>Damn Parking addresses uncertainty about parking availability. Interviews documented drivers circling lots, waiting for departing vehicles, and choosing more distant spaces. One Phase 1 participant reported a 40-minute search and lateness to work. The intended benefit is a better-informed decision about where to look. Reduced search time has not been demonstrated.</p>
+        <p>This case is about the <strong>Live Parking Monitoring</strong> slice, not a commercial launch. The course work is estimation and planning. The hours below are not hours the team already worked in Sprint 2.</p>
+        <h2>Proposed scope and who it is for</h2>
+        <p>Six stories: nearby-lot lookup, live availability comparison, directions, a manager view of patterns and possible misuse, parking filters, and available-space counts. Drivers get location and occupancy. Managers get a summary for a person to review. The build assumes an existing service already supplies occupancy observations. It does not train a new computer-vision model.</p>
+        <p>The manager view is human review. It is not enforcement and it does not track identity. That matches the Sprint 1 privacy constraint.</p>
+        <p>Left out: camera installation, a new model, payments, reservations, automated enforcement, and a full commercial deployment. An earlier idea of 10–15 lots and about 60 cameras is a future option, not this baseline. User departure reports and predictions of when a stall will open are also outside these six stories. The Sprint 1 prototype is still the broader concept. This estimate does not claim the charter’s full success bar is met.</p>
+        <h2>Options</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. Options the case asks the team to weigh</caption>
+            <thead>
+              <tr><th>Option</th><th>What it means</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Keep current search methods</td>
+                <td>No new build. Drivers keep using maps, looking for themselves, and asking other people.</td>
+              </tr>
+              <tr>
+                <td>Develop the limited slice</td>
+                <td>Test whether availability information helps driver and manager tasks inside a fixed boundary.</td>
+              </tr>
+              <tr>
+                <td>Pursue the broader camera launch</td>
+                <td>Needs its own scope, a data-access plan, an infrastructure budget, and a separate estimate.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The recommendation is to keep validating the limited slice before committing to implementation or a commercial deployment.</p>
+        <h2>Cost and schedule evidence</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. Planning figures used in the case, October 5, 2026</caption>
+            <thead>
+              <tr><th>Measure</th><th>Planning estimate</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Effort range</td><td>340–680 team hours</td></tr>
+              <tr><td>Expected effort</td><td>538 team hours</td></tr>
+              <tr><td>Loaded labor rate</td><td>$60 per person-hour, a classroom assumption</td></tr>
+              <tr><td>Labor cost range</td><td>$20,400–$40,800</td></tr>
+              <tr><td>Expected labor cost</td><td>$32,280</td></tr>
+              <tr><td>Team capacity</td><td>4 people × 20 hours/week = 80 team hours/week</td></tr>
+              <tr><td>Elapsed schedule</td><td>4.25–8.5 weeks; expected 6.73 weeks</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The range includes 40 team hours for integration and coordination. It excludes hosting, maps, camera access, support, and other operating costs that would be billed separately. The calendar assumes the team’s hours are actually available. The <a href="/sprint2/estimation.html">estimation appendix</a> shows the arithmetic.</p>
+        <h2>Value, and what is still unknown</h2>
+        <p>Possible value is skipping a lot that is already full, comparing options before arrival, and giving managers an occupancy summary. Those benefits depend on accuracy, freshness, coverage, and whether people can use the screen. The research does not establish willingness to pay, how customers would be acquired, recurring revenue, or a measured dollar saving.</p>
+        <p>The <a href="/sprint2/roi.html">ROI analysis</a> is a set of break-even tests, not a forecast. Evidence still needed: camera-service terms, occupancy accuracy in representative conditions, operating-cost quotes, and feedback from drivers and lot operators. “Misuse” is not defined yet. Occupancy data alone does not prove every kind of misuse.</p>
+        <h2>Recommendation</h2>
+        <p>The project manager evaluates readiness and presents the go or no-go recommendation. Decisions that change scope, budget, major requirements, or the project objective need the team, and the sponsor when that applies. Day-to-day choices inside the approved scope stay with the project manager. Anything past that authority gets escalated.</p>
       </section>
 
       <section class="pdf-panel" id="business-case-pdf" aria-label="Business Case PDF">

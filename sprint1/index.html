@@ -19,6 +19,8 @@
       <li><a href="/sprint1/index.html">Sprint 1</a></li>
       <li><a href="/sprint2/index.html">Sprint 2</a></li>
       <li><a href="/sprint3/index.html">Sprint 3</a></li>
+      <li><a href="/sprint4/index.html">Sprint 4</a></li>
+      <li><a href="/sprint5/index.html">Sprint 5</a></li>
     </ul>
   </nav>
 
@@ -26,12 +28,12 @@
     <div class="container">
       <p class="eyebrow">Sprint 01 · <span class="status-pill">Live</span></p>
       <h1>Foundation sprint</h1>
-      <p class="lede">Damn Parking turns campus lot cameras into a live open-stall signal. Sprint 1 locked the problem, chose the direction, and published the course deliverables below, each with an on-page PDF viewer and download.</p>
+      <p class="lede">We picked the problem and wrote the rules for the prototype. Start with the brief. Open a PDF only if someone asks for the source.</p>
       <ul class="subnav">
+        <li><a href="#brief">Presenter brief</a></li>
         <li><a href="/sprint1/market-research.html">Market Research</a></li>
         <li><a href="/sprint1/business-strategy.html">Business Strategy</a></li>
         <li><a href="/sprint1/project-charter.html">Project Charter</a></li>
-        <li><a href="/sprint1/retrospective.html">Retrospective</a></li>
         <li><a href="/sprint1/contributions.html">Contributions &amp; AI</a></li>
       </ul>
     </div>
@@ -40,39 +42,122 @@
 
   <main class="page-main">
     <div class="container">
-      <section class="section" style="padding-top:2rem">
-        <h2>Sprint 1 documents</h2>
-        <p class="doc-body">Each page opens the deliverable in a scrollable viewer. Use the download button when you need a copy for review.</p>
+      <section class="section" id="brief" style="padding-top:2rem">
+        <p class="brief-kicker">Presenter brief</p>
+        <h2>Say this first</h2>
+        <p class="say-line">Drivers already know where the lots are. They still circle because they cannot tell whether a useful space will be open when they arrive.</p>
+        <p class="brief-help">Sprint 1 turned five candidate ideas into Damn Parking: a limited campus prototype for live availability. It is not a payment app and not a city-wide camera network.</p>
+
+        <h3>Key takeaways</h3>
+        <div class="take-grid">
+          <article class="take">
+            <span class="take-kicker">Market research</span>
+            <h3>Location is not availability</h3>
+            <p>One Phase 1 driver spent about 40 minutes and arrived late. Phase 2 drivers asked for nearby space, crowding, and when a stall would open. Maps did not answer that.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Business strategy</span>
+            <h3>Help the search, don’t promise a stall</h3>
+            <p>The offer is a clearer view of selected lots. Less circling is a benefit we still have to measure. The first users are students and other campus drivers, and not every driver struggles the same way.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Project charter</span>
+            <h3>A prototype with a hard fence</h3>
+            <p>In: availability, a basic map, departure updates, and a limited camera demo. Out: city-wide cameras, a full network, payments, and a commercial launch. Four of five people in the local survey reported a recent parking problem.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">Contributions and AI</span>
+            <h3>Four owners, human decisions</h3>
+            <p>Joe owns portal and product. Saul, David, and Kevin own engineering. AI drafted pages and PM text. The team rejected a payment marketplace and kept occupancy intelligence.</p>
+          </article>
+          <article class="take">
+            <span class="take-kicker">What we did</span>
+            <h3>Handshake became live occupancy</h3>
+            <p>The first parking idea was a token for a departing stall. Interviews asked a broader question: where is space, and how full is the lot? Departure updates stayed. They stopped being the only source.</p>
+          </article>
+        </div>
+
+        <figure class="figure">
+          <figcaption>Figure 1. How Sprint 1 narrowed the project</figcaption>
+          <ol class="funnel">
+            <li>
+              <strong>Five ideas</strong>
+              Cash-flow forecaster, tax helper, personal-finance autopilot, AI bike fit, and parking.
+            </li>
+            <li>
+              <strong>Parking handshake</strong>
+              Register the stall you are leaving and redeem a token for another. Too narrow for what drivers asked.
+            </li>
+            <li>
+              <strong>Damn Parking</strong>
+              Live availability at selected lots, a map, departure updates, and a small camera demo.
+            </li>
+          </ol>
+        </figure>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Table 1. What Sprint 1 produced</caption>
+            <thead>
+              <tr>
+                <th>Deliverable</th>
+                <th>What we decided</th>
+                <th>If they ask for the source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Market research</td>
+                <td>Repeat searching, real time loss, and a clear information gap beat the other ideas.</td>
+                <td><a href="/sprint1/market-research.html">Synthesis and both interview phases</a></td>
+              </tr>
+              <tr>
+                <td>Business strategy</td>
+                <td>Strategy becomes a limited prototype. Completing features does not prove demand or saved time.</td>
+                <td><a href="/sprint1/business-strategy.html">Strategy packet</a></td>
+              </tr>
+              <tr>
+                <td>Project charter</td>
+                <td>Stakeholders, constraints, assumptions, and a target bar for the prototype.</td>
+                <td><a href="/sprint1/project-charter.html">Charter</a></td>
+              </tr>
+              <tr>
+                <td>Contributions and AI</td>
+                <td>Who owned the work, and which AI drafts the team rewrote or rejected.</td>
+                <td><a href="/sprint1/contributions.html">Accountability note</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Source packets</h2>
+        <p class="doc-body">Use these when a reviewer wants the original pages. The brief above is the talk track.</p>
         <div class="tile-grid">
           <a class="tile" href="/sprint1/market-research.html">
             <span class="tile-num">01 · Research</span>
             <h3>Market Research</h3>
-            <p>Interview synthesis plus Phase 1 &amp; 2 packets that selected Damn Parking over other candidate ideas.</p>
-            <span class="tile-arrow">View PDF →</span>
+            <p>Interview synthesis plus the Phase 1 and Phase 2 packets.</p>
+            <span class="tile-arrow">Open packet</span>
           </a>
           <a class="tile" href="/sprint1/business-strategy.html">
             <span class="tile-num">02 · Strategy</span>
             <h3>Business Strategy</h3>
-            <p>Strategy-to-project chain: why campus CV occupancy earns the right to exist this semester.</p>
-            <span class="tile-arrow">View PDF →</span>
+            <p>Why a campus occupancy prototype earns the semester.</p>
+            <span class="tile-arrow">Open packet</span>
           </a>
           <a class="tile" href="/sprint1/project-charter.html">
             <span class="tile-num">03 · Charter</span>
             <h3>Project Charter</h3>
-            <p>Scope, constraints, assumptions, stakeholders, and success criteria for the Damn Parking prototype.</p>
-            <span class="tile-arrow">View PDF →</span>
-          </a>
-          <a class="tile" href="/sprint1/retrospective.html">
-            <span class="tile-num">04 · Retro</span>
-            <h3>Retrospective</h3>
-            <p>Team reflection after Sprint 1: what went well, what to improve, and how we will run Sprint 2.</p>
-            <span class="tile-arrow">View PDF →</span>
+            <p>Scope, constraints, stakeholders, and success criteria.</p>
+            <span class="tile-arrow">Open packet</span>
           </a>
           <a class="tile" href="/sprint1/contributions.html">
             <span class="tile-num">05 · Accountability</span>
             <h3>Contributions &amp; AI</h3>
-            <p>Who owned what, who reviewed what, and how generative AI was used on portal and PM artifacts.</p>
-            <span class="tile-arrow">Open →</span>
+            <p>Owners and the AI disclosure.</p>
+            <span class="tile-arrow">Open packet</span>
           </a>
         </div>
       </section>
@@ -82,7 +167,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">Damn Parking</div>
-      <p class="footer-meta"><a href="/index.html">Home</a> · Sprint 1</p>
+      <p class="footer-meta"><a href="/index.html">Home</a> · Sprint 1 brief</p>
     </div>
   </footer>
   <script src="/assets/js/site.js"></script>

@@ -19,6 +19,8 @@
       <li><a href="/sprint1/index.html">Sprint 1</a></li>
       <li><a href="/sprint2/index.html">Sprint 2</a></li>
       <li><a href="/sprint3/index.html">Sprint 3</a></li>
+      <li><a href="/sprint4/index.html">Sprint 4</a></li>
+      <li><a href="/sprint5/index.html">Sprint 5</a></li>
     </ul>
   </nav>
 
@@ -41,6 +43,9 @@
 
   <main class="page-main">
     <div class="container doc-body with-pdfs">
+      <aside class="presenter-strip">
+        <p><strong>Presenter note.</strong> 340 to 680 team hours, 538 expected. Function points and story points overlap, and both rates are assumptions. The range chart is on the <a href="/sprint2/index.html#brief">Sprint 2 brief</a>.</p>
+      </aside>
       <section class="section" style="padding-top:0">
         <h2>Estimation appendix summary</h2>
         <p>The team estimated the <strong>Live Parking Monitoring</strong> slice (six backlog stories, 32 story points). Scope includes nearby lot views, live availability, filtering, directions, and a manager dashboard for patterns and misuse review. Out of scope: camera installation, training a new computer-vision model, payments, reservations, and automated enforcement.</p>
@@ -53,7 +58,45 @@
           <li><strong>Calendar:</strong> about 4.25 to 8.5 weeks at 80 team hours per week; expected about 6.7 weeks</li>
           <li><strong>Appendix date:</strong> October 5, 2026 (consolidates the September 29 estimate)</li>
         </ul>
-        <p>Scroll the PDFs below for the Estimation Appendix and the supporting Lesson 9 worksheets. Use Download PDF when you need a copy for review.</p>
+        <h2>Function points</h2>
+        <p>Counts are preliminary. They assume an existing camera service and an external map. Map and list views are not counted twice. Directions are assumed to be shown inside the product. A plain external link would need a recount.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. Function-point count for the slice</caption>
+            <thead>
+              <tr><th>Category</th><th>What was counted</th><th>Count</th><th>Weight</th><th>Points</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>External inputs</td><td>Occupancy updates</td><td>1</td><td>4</td><td>4</td></tr>
+              <tr><td>External outputs</td><td>Calculated availability, manager summaries, directions</td><td>3</td><td>5</td><td>15</td></tr>
+              <tr><td>External inquiries</td><td>Nearby-lot lookup and filtering</td><td>1</td><td>4</td><td>4</td></tr>
+              <tr><td>Internal logical files</td><td>Lot information and occupancy history</td><td>2</td><td>10</td><td>20</td></tr>
+              <tr><td>External interface files</td><td>Map and routing data</td><td>1</td><td>7</td><td>7</td></tr>
+              <tr><td>Total</td><td></td><td></td><td></td><td>50</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The activity’s suggested rate is 6–12 hours per function point. Nine is the midpoint we selected, and it is an assumption. Base effort is 300, 450, and 600 hours. Adding the 40-hour allowance gives 340, 490, and 640.</p>
+        <h2>Story points</h2>
+        <p>The six stories total 32 points, including the Should and the Could. A two-week sprint at four people and 40 hours each is 160 team hours. Velocity is assumed at 16, 10, and 8 points per sprint because no implementation sprint has been measured.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Table. Story-point effort before anyone has a measured velocity</caption>
+            <thead>
+              <tr><th>Scenario</th><th>Velocity</th><th>Sprints</th><th>Base hours</th><th>With 40 h</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Low effort</td><td>16</td><td>2</td><td>320</td><td>360</td></tr>
+              <tr><td>Middle</td><td>10</td><td>3.2</td><td>512</td><td>552</td></tr>
+              <tr><td>High effort</td><td>8</td><td>4</td><td>640</td><td>680</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>How the two answers were reconciled</h2>
+        <p>Function points: 340–640 hours, middle 490. Story points: 360–680 hours, middle 552. The middle-value ratio is 552 ÷ 490 = 1.13. They share the scope and the 40-hour allowance, so agreement is a cross-check, not independent proof. Productivity is the input that moves the answer most.</p>
+        <p>Combined range: 340–680 hours. PERT uses optimistic 340, most likely 552 (the more cautious story-point middle), and pessimistic 680. Expected effort is (340 + 4 × 552 + 680) ÷ 6 = 538 hours. At $60 an hour that is $20,400–$40,800, expected $32,280. At 80 team hours a week the calendar is 4.25–8.5 weeks, expected 6.73. These are projected implementation effort and labor cost, not Sprint 2 spending.</p>
+        <p>The starter worksheet looked at Damnlines, ParkNav, and BestParking and suggested a first release of about 2–4 months for a team of four. That comparison is broader and was not substituted for this slice. The integration allowance is 10 hours for occupancy data and calculations, 12 for the interface, map, directions, and dashboard, 8 for end-to-end testing, and 8 for coordination. Those lines sum to 38. The worksheets applied 40, so 2 hours stay unallocated.</p>
+        <p>The PDFs below are the appendix and the two Lesson 9 worksheets. The tables above are the same numbers, written so the page can be read without opening them.</p>
       </section>
 
       <section class="pdf-panel" id="estimation-appendix-pdf" aria-label="Estimation Appendix PDF">

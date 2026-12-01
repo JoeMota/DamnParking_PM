@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Damn Parking</title>
-  <meta name="description" content="Live parking occupancy from the cameras already on your lot. Damn Parking: UTEP Living Project Portal." />
+  <meta name="description" content="Damn Parking living project portal. Presenter briefs for each sprint, with the source PDFs underneath." />
   <link rel="stylesheet" href="/assets/css/main.css" />
 </head>
 <body class="page-home">
@@ -15,103 +15,75 @@
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
     <ul class="nav-links" id="nav-menu">
-      <li><a href="/index.html" aria-current="page">Home</a></li>
+      <li><a href="/index.html">Home</a></li>
       <li><a href="/about/index.html">About</a></li>
       <li><a href="/sprint1/index.html">Sprint 1</a></li>
       <li><a href="/sprint2/index.html">Sprint 2</a></li>
       <li><a href="/sprint3/index.html">Sprint 3</a></li>
+      <li><a href="/sprint4/index.html">Sprint 4</a></li>
+      <li><a href="/sprint5/index.html">Sprint 5</a></li>
     </ul>
   </nav>
 
-  <header class="hero">
-    <div class="hero-canvas-wrap">
-      <div id="parking-canvas" role="img" aria-label="Interactive 3D parking lot. Drag to look around, scroll to zoom."></div>
-      <div class="hero-gradient" aria-hidden="true"></div>
-    </div>
-
+  <header class="hero hero-static">
     <div class="hero-content">
+      <p class="hero-kicker">UTEP CS 4390 / 5388 · Living project portal</p>
       <h1 class="hero-brand">Damn Parking</h1>
-      <p class="hero-tagline">Stop circling. See open bays the moment a camera does.</p>
+      <p class="hero-tagline">Campus parking occupancy from cameras already on the lot. Each sprint opens with a brief a presenter can say out loud.</p>
       <div class="hero-ctas">
-        <a class="btn btn-primary" href="/sprint3/index.html">View Sprint 3</a>
-        <a class="btn btn-ghost" href="/sprint2/index.html">Sprint 2</a>
-      </div>
-      <p class="hero-orbit-hint">Drag to look around · Scroll to zoom</p>
-    </div>
-
-    <div class="live-hud" aria-label="Live lot status">
-      <div class="hud-cell">
-        <div class="hud-label">Open</div>
-        <div class="hud-value open" id="hud-open">-</div>
-      </div>
-      <div class="hud-cell">
-        <div class="hud-label">Taken</div>
-        <div class="hud-value occ" id="hud-occ">-</div>
-      </div>
-      <div class="hud-cell">
-        <div class="hud-label">Cameras</div>
-        <div class="hud-value">3</div>
-      </div>
-      <div class="hud-cell">
-        <div class="hud-label">Status</div>
-        <div class="hud-value live"><span class="live-dot" aria-hidden="true"></span><span id="hud-event">Live</span></div>
+        <a class="btn btn-primary" href="/sprint5/index.html">Open Sprint 5</a>
+        <a class="btn btn-ghost" href="/sprint1/index.html">Start at Sprint 1</a>
       </div>
     </div>
   </header>
 
   <section class="story story-light">
     <div class="story-inner">
-      <h2>Visibility changes everything.</h2>
-      <p>Empty stalls hide in plain sight. Damn Parking turns lot cameras into a live occupancy map, so drivers go straight to space, and campus ops finally see the truth.</p>
+      <h2>Present the sprint. Don’t read the PDF.</h2>
+      <p>Every sprint page leads with the line to open on, the decisions we made, and a figure and table we drew for the room. The original packets stay on the page when someone wants the source.</p>
     </div>
   </section>
 
-  <section class="story story-dark">
-    <div class="story-inner">
-      <h2>No new sensors in the asphalt.</h2>
-      <p>We layer computer vision on cameras you already own. Bay-level open or occupied. Published live. Built for a campus pilot, managed in the open on this portal.</p>
-      <div class="story-ctas">
-        <a class="btn btn-primary" href="/sprint1/project-charter.html">Read the charter</a>
-        <a class="btn btn-ghost" href="/sprint1/market-research.html">See the research</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="story story-panel">
-    <div class="story-inner">
-      <h2>A living project record.</h2>
-      <p>This isn’t a product storefront. It’s how we run the semester: decisions, scope, and artifacts an engineering lead could audit.</p>
-    </div>
-  </section>
-
-  <section class="portal-strip">
+  <section class="portal-strip" id="sprints">
     <div class="intro">
-      <h2>Explore the portal</h2>
-      <p>Sprint pages grow across the semester. Start with the foundation.</p>
+      <h2>Sprint briefs</h2>
+      <p>Open the sprint you are presenting. The brief is at the top.</p>
     </div>
     <div class="tile-grid">
-      <a class="tile" href="/about/index.html">
-        <span class="tile-num">Team</span>
-        <h3>About</h3>
-        <p>Who we are, what we own, and who reviews what.</p>
-        <span class="tile-arrow">Open</span>
-      </a>
       <a class="tile" href="/sprint1/index.html">
         <span class="tile-num">Sprint 1</span>
         <h3>Foundation</h3>
-        <p>Market research, strategy, charter, and retrospective, with on-page PDFs.</p>
-        <span class="tile-arrow">Open</span>
+        <p>Five ideas became one prototype: live availability, not a space-trading app.</p>
+        <span class="tile-arrow">Open brief</span>
       </a>
       <a class="tile" href="/sprint2/index.html">
         <span class="tile-num">Sprint 2</span>
         <h3>Business case</h3>
-        <p>Estimation, budget, ROI, and change log with on-page PDFs.</p>
-        <span class="tile-arrow">Open</span>
+        <p>Six stories, 340–680 hours, and a $35,469 build request that is still a plan.</p>
+        <span class="tile-arrow">Open brief</span>
       </a>
       <a class="tile" href="/sprint3/index.html">
         <span class="tile-num">Sprint 3</span>
         <h3>Field research</h3>
-        <p>Competitor field study and change log, with on-page PDFs.</p>
+        <p>No direct competitor. The first audience is drivers who already struggle to park.</p>
+        <span class="tile-arrow">Open brief</span>
+      </a>
+      <a class="tile" href="/sprint4/index.html">
+        <span class="tile-num">Sprint 4</span>
+        <h3>Quality targets</h3>
+        <p>90% coverage, 90% accuracy, updates under two minutes, and a severity scale.</p>
+        <span class="tile-arrow">Open brief</span>
+      </a>
+      <a class="tile" href="/sprint5/index.html">
+        <span class="tile-num">Sprint 5</span>
+        <h3>Mobile journey</h3>
+        <p>Login, signup, map, lot camera, and passing a spot on. A possible UI, not a shipped app.</p>
+        <span class="tile-arrow">Open brief</span>
+      </a>
+      <a class="tile" href="/about/index.html">
+        <span class="tile-num">Team</span>
+        <h3>About</h3>
+        <p>Joe Mota, Saul Burns, David Vasquez, and Kevin Llamas.</p>
         <span class="tile-arrow">Open</span>
       </a>
     </div>
@@ -123,11 +95,10 @@
         <div class="footer-brand">Damn Parking</div>
         <p class="footer-meta" style="margin-top:0.4rem">UTEP CS 4390 / 5388 · Living Project Portal</p>
       </div>
-      <p class="footer-meta">Source on <a href="https://github.com/JoeMota/DamnParking_PM">GitHub</a>. Sprint 3 field research is on this portal.</p>
+      <p class="footer-meta">Source on <a href="https://github.com/JoeMota/DamnParking_PM">GitHub</a>. Sprint briefs are the presentation layer. PDFs remain the source packets.</p>
     </div>
   </footer>
 
   <script src="/assets/js/site.js"></script>
-  <script type="module" src="/assets/js/parking-scene.js"></script>
 </body>
 </html>

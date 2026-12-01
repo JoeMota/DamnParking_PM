@@ -2,7 +2,7 @@
 
 UTEP **CS 4390 / 5388 Software Project Management** deliverable: a public Living Project Portal for **Damn Parking**, a campus computer-vision concept that turns lot cameras into a live open-stall signal.
 
-This repository is the website source (static HTML/CSS/JS). The 3D lot on the home page is a cinematic visualization, not a production CV system.
+This repository is the website source (static HTML/CSS/JS). Each sprint page opens with a presenter brief: the line to say, a figure, and a table. PDF packets stay on the document pages as the source record. The home page does not include a product demo.
 
 ## Run locally
 
@@ -44,7 +44,6 @@ GitHub Actions (`.github/workflows/ci.yml`) runs the same checks on pull request
 | Market Research | `sprint1/market-research.html` (+ PDFs) |
 | Business Strategy | `sprint1/business-strategy.html` (+ PDF) |
 | Project Charter | `sprint1/project-charter.html` (+ PDF) |
-| Retrospective | `sprint1/retrospective.html` (+ PDF) |
 | Contributions & AI | `sprint1/contributions.html` (+ PDF) |
 | Sprint 2 | `sprint2/` |
 | Business Case | `sprint2/business-case.html` (+ PDF) |
@@ -55,8 +54,13 @@ GitHub Actions (`.github/workflows/ci.yml`) runs the same checks on pull request
 | Sprint 3 | `sprint3/` |
 | Competitor Field Research | `sprint3/competitor-research.html` (+ PDF) |
 | Sprint 3 Change Log | `sprint3/change-log.html` (+ PDF) |
+| Sprint 4 | `sprint4/` (quality-target brief) |
+| Sprint 5 | `sprint5/` (Figma mobile user journey) |
+| Sprint 5 Change Log | `sprint5/change-log.html` (+ PDF) |
 
-PDFs live in `assets/pdfs/`. Each document page embeds a scrollable on-page viewer (~80vh) and a download button. Peer evaluations stay off this site.
+Sprint retrospectives are not on this portal. They are private course submissions.
+
+PDFs live in `assets/pdfs/`. Each public document page has the same content as readable text, a scrollable viewer, and a download button. Peer evaluations and retrospectives stay off this site.
 
 ## Team notes
 
@@ -66,5 +70,4 @@ PDFs live in `assets/pdfs/`. Each document page embeds a scrollable on-page view
 ## Stack
 
 - Static HTML + CSS
-- Three.js (ES module CDN) for the parking visualization
 - No build step required

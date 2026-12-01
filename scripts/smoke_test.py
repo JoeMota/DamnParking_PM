@@ -25,7 +25,6 @@ REQUIRED_PAGES = [
     "sprint1/market-research.html",
     "sprint1/business-strategy.html",
     "sprint1/project-charter.html",
-    "sprint1/retrospective.html",
     "sprint1/contributions.html",
     "sprint2/index.html",
     "sprint2/business-case.html",
@@ -36,12 +35,15 @@ REQUIRED_PAGES = [
     "sprint3/index.html",
     "sprint3/competitor-research.html",
     "sprint3/change-log.html",
+    "sprint4/index.html",
+    "sprint5/index.html",
+    "sprint5/change-log.html",
 ]
 
 REQUIRED_ASSETS = [
     "assets/css/main.css",
     "assets/js/site.js",
-    "assets/js/parking-scene.js",
+    "assets/img/sprint5/mobile-journey.png",
     "assets/img/team/joe-mota.jpg",
     "assets/img/team/saul-burns.jpg",
     "assets/img/team/david-vasquez.jpg",
@@ -51,7 +53,6 @@ REQUIRED_ASSETS = [
     "assets/pdfs/sprint1-market-research-phase-2.pdf",
     "assets/pdfs/sprint1-business-strategy.pdf",
     "assets/pdfs/sprint1-project-charter.pdf",
-    "assets/pdfs/sprint1-retrospective.pdf",
     "assets/pdfs/sprint1-contributions.pdf",
     "assets/pdfs/sprint2-project-estimation-starter.pdf",
     "assets/pdfs/sprint2-estimation-activity.pdf",
@@ -62,20 +63,20 @@ REQUIRED_ASSETS = [
     "assets/pdfs/sprint2-change-log.pdf",
     "assets/pdfs/sprint3-competitor-field-research.pdf",
     "assets/pdfs/sprint3-change-log.pdf",
+    "assets/pdfs/sprint5-change-log.pdf",
 ]
 
 REQUIRED_SECTIONS = {
     "index.html": [
         "Damn Parking",
-        "parking-canvas",
-        "assets/js/parking-scene.js",
-        "Drag to look around",
-        "Sprint 2",
-        "Business case",
+        "Sprint briefs",
+        "Present the sprint",
+        "/sprint1/index.html",
         "/sprint2/index.html",
-        "Sprint 3",
-        "Field research",
         "/sprint3/index.html",
+        "/sprint4/index.html",
+        "/sprint5/index.html",
+        "Mobile journey",
     ],
     "about/index.html": [
         "About",
@@ -84,6 +85,9 @@ REQUIRED_SECTIONS = {
         "Saul Burns",
         "David Vasquez",
         "Kevin Llamas",
+        "Portal and product",
+        "CR-01",
+        "CR-02",
         "assets/img/team/joe-mota.jpg",
         "assets/img/team/saul-burns.jpg",
         "assets/img/team/david-vasquez.jpg",
@@ -92,7 +96,7 @@ REQUIRED_SECTIONS = {
         "BS CS",
         "BS Computer Science",
     ],
-    "sprint1/index.html": ["Sprint 1", "market-research", "retrospective", "View PDF"],
+    "sprint1/index.html": ["Sprint 1", "Presenter brief", "Figure 1", "Table 1", "market-research", "contributions.html"],
     "sprint1/project-charter.html": ["Project Charter", "pdf-link", "pdf-viewer", "doc-label"],
     "sprint1/market-research.html": [
         "Market Research",
@@ -102,8 +106,7 @@ REQUIRED_SECTIONS = {
         "sprint1-market-research-phase-2.pdf",
     ],
     "sprint1/business-strategy.html": ["Business Strategy", "pdf-link", "pdf-viewer", "doc-label"],
-    "sprint1/retrospective.html": ["Retrospective", "pdf-link", "pdf-viewer", "sprint1-retrospective.pdf", "doc-label"],
-    "sprint1/contributions.html": ["Contributions", "pdf-viewer", "pdf-link", "doc-label"],
+    "sprint1/contributions.html": ["Contributions", "pdf-viewer", "pdf-link", "doc-label", "Cursor", "rejected"],
     "sprint2/index.html": [
         "Sprint 2",
         "Business Case",
@@ -116,7 +119,11 @@ REQUIRED_SECTIONS = {
         "budget.html",
         "roi.html",
         "change-log.html",
-        "View PDF",
+        "Presenter brief",
+        "Figure 2",
+        "Table 2",
+        "538",
+        "Contributions and AI",
     ],
     "sprint2/business-case.html": [
         "Business Case",
@@ -125,6 +132,8 @@ REQUIRED_SECTIONS = {
         "doc-label",
         "sprint2-business-case.pdf",
         "Download PDF",
+        "Options",
+        "538 team hours",
     ],
     "sprint2/estimation.html": [
         "Estimation",
@@ -166,7 +175,12 @@ REQUIRED_SECTIONS = {
         "Change Log",
         "competitor-research.html",
         "change-log.html",
-        "View PDF",
+        "Presenter brief",
+        "Figure 4",
+        "Table 4",
+        "A-01",
+        "P07",
+        "Contributions and AI",
     ],
     "sprint3/competitor-research.html": [
         "Competitor Field Research",
@@ -186,6 +200,40 @@ REQUIRED_SECTIONS = {
         "Download PDF",
         "CR-01",
     ],
+    "sprint4/index.html": [
+        "Sprint 4",
+        "Presenter brief",
+        "Figure 5",
+        "Table 6",
+        "90%",
+        "Severity 3",
+        "$33,780",
+        "Contributions and AI",
+        "not published",
+    ],
+    "sprint5/index.html": [
+        "Sprint 5",
+        "Presenter brief",
+        "Figure 6",
+        "Table 8",
+        "mobile-journey.png",
+        "figma.com/design/EmBH1LWbcRI2ihnT4WalMS",
+        "Possible UI",
+        "Mike Loya",
+        "change-log.html",
+        "Contributions and AI",
+    ],
+    "sprint5/change-log.html": [
+        "Change Log",
+        "What changed",
+        "Why",
+        "Affects",
+        "pdf-viewer",
+        "pdf-link",
+        "sprint5-change-log.pdf",
+        "Download PDF",
+        "538",
+    ],
 }
 
 SMOKE_PATHS = [
@@ -198,7 +246,6 @@ SMOKE_PATHS = [
     "/sprint1/market-research.html",
     "/sprint1/business-strategy.html",
     "/sprint1/project-charter.html",
-    "/sprint1/retrospective.html",
     "/sprint1/contributions.html",
     "/sprint2/",
     "/sprint2/index.html",
@@ -211,9 +258,14 @@ SMOKE_PATHS = [
     "/sprint3/index.html",
     "/sprint3/competitor-research.html",
     "/sprint3/change-log.html",
+    "/sprint4/",
+    "/sprint4/index.html",
+    "/sprint5/",
+    "/sprint5/index.html",
+    "/sprint5/change-log.html",
     "/assets/css/main.css",
     "/assets/js/site.js",
-    "/assets/js/parking-scene.js",
+    "/assets/img/sprint5/mobile-journey.png",
     "/assets/img/team/joe-mota.jpg",
     "/assets/img/team/saul-burns.jpg",
     "/assets/img/team/david-vasquez.jpg",
@@ -223,7 +275,6 @@ SMOKE_PATHS = [
     "/assets/pdfs/sprint1-market-research-phase-2.pdf",
     "/assets/pdfs/sprint1-business-strategy.pdf",
     "/assets/pdfs/sprint1-project-charter.pdf",
-    "/assets/pdfs/sprint1-retrospective.pdf",
     "/assets/pdfs/sprint1-contributions.pdf",
     "/assets/pdfs/sprint2-project-estimation-starter.pdf",
     "/assets/pdfs/sprint2-estimation-activity.pdf",
@@ -234,6 +285,7 @@ SMOKE_PATHS = [
     "/assets/pdfs/sprint2-change-log.pdf",
     "/assets/pdfs/sprint3-competitor-field-research.pdf",
     "/assets/pdfs/sprint3-change-log.pdf",
+    "/assets/pdfs/sprint5-change-log.pdf",
 ]
 
 PDF_HREF_RE = re.compile(
@@ -521,53 +573,31 @@ def check_http_smoke(failures: Failures) -> None:
             except Exception as exc:  # noqa: BLE001
                 failures.add(f"request failed for {path}: {exc}")
 
-        # Confirm home references the 3D scene module and that module is loadable.
         with urllib.request.urlopen(base + "/index.html", timeout=5) as resp:
             home = resp.read().decode("utf-8", errors="replace")
-        if "assets/js/parking-scene.js" not in home:
-            failures.add("index.html does not reference parking-scene.js")
-        else:
-            with urllib.request.urlopen(base + "/assets/js/parking-scene.js", timeout=5) as resp:
-                scene = resp.read().decode("utf-8", errors="replace")
-            if "THREE" not in scene and "three" not in scene:
-                failures.add("parking-scene.js does not appear to reference Three.js")
-            for needle in (
-                "makePerson",
-                "updatePeople",
-                "pointerdown",
-                "buildLeavePath",
-                "buildArrivePath",
-                "populateCityBlock",
-                "makeStreetTexture",
-                "addSkyDome",
-                "MeshPhysicalMaterial",
-                "SpotLight",
-            ):
-                if needle not in scene:
-                    failures.add(f"parking-scene.js missing expected feature marker: {needle}")
+        if "parking-scene.js" in home or "parking-canvas" in home:
+            failures.add("index.html still includes the removed lot demo")
+        if "sprint5/index.html" not in home:
+            failures.add("index.html does not link the Sprint 5 brief")
     finally:
         server.shutdown()
         server.server_close()
 
 
-def check_retrospective_published(failures: Failures) -> None:
-    """Sprint 1 Retrospective is published on the public portal with viewer + download."""
+def check_retrospective_private(failures: Failures) -> None:
+    """Retrospectives stay off the public portal. They are submitted privately."""
     page = ROOT / "sprint1" / "retrospective.html"
     pdf = ROOT / "assets" / "pdfs" / "sprint1-retrospective.pdf"
-    if not page.is_file():
-        failures.add("missing sprint1/retrospective.html")
-    if not pdf.is_file():
-        failures.add("missing assets/pdfs/sprint1-retrospective.pdf")
-    elif not pdf.read_bytes().startswith(b"%PDF"):
-        failures.add("sprint1-retrospective.pdf does not look like a PDF")
-    if page.is_file():
-        content = page.read_text(encoding="utf-8")
-        for needle in ("sprint1-retrospective.pdf", "pdf-viewer", "<iframe", "Download PDF", "doc-label"):
-            if needle not in content:
-                failures.add(f"retrospective.html missing {needle!r}")
-    hub = ROOT / "sprint1" / "index.html"
-    if hub.is_file() and "retrospective.html" not in hub.read_text(encoding="utf-8"):
-        failures.add("sprint1/index.html must link to retrospective.html")
+    if page.exists():
+        failures.add("sprint1/retrospective.html must not be published")
+    if pdf.exists():
+        failures.add("sprint1-retrospective.pdf must not be published")
+    for html_path in ROOT.rglob("*.html"):
+        if ".git" in html_path.parts:
+            continue
+        content = html_path.read_text(encoding="utf-8")
+        if "retrospective.html" in content or "sprint1-retrospective.pdf" in content:
+            failures.add(f"{html_path.relative_to(ROOT)} still links a retrospective file")
 
 
 def main() -> int:
@@ -580,7 +610,7 @@ def main() -> int:
         ("vercel static config", check_vercel_static),
         ("no preact package", check_no_preact_package),
         ("pdf link parity", check_pdf_links),
-        ("retrospective published", check_retrospective_published),
+        ("retrospective private", check_retrospective_private),
         ("html structure", check_html_structure),
         ("local asset refs", check_local_asset_refs),
         ("root-absolute links", check_root_absolute_internal_links),

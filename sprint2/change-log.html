@@ -19,6 +19,8 @@
       <li><a href="/sprint1/index.html">Sprint 1</a></li>
       <li><a href="/sprint2/index.html">Sprint 2</a></li>
       <li><a href="/sprint3/index.html">Sprint 3</a></li>
+      <li><a href="/sprint4/index.html">Sprint 4</a></li>
+      <li><a href="/sprint5/index.html">Sprint 5</a></li>
     </ul>
   </nav>
 
@@ -41,9 +43,34 @@
 
   <main class="page-main">
     <div class="container doc-body with-pdfs">
+      <aside class="presenter-strip">
+        <p><strong>Presenter note.</strong> The estimate covers six stories and four people at 20 hours a week. The 60-camera launch is future work. The decision table is on the <a href="/sprint2/index.html#brief">Sprint 2 brief</a>.</p>
+      </aside>
       <section class="section" style="padding-top:0">
-        <h2>Why this log exists</h2>
-        <p>Sprint 2 turns the broader Damn Parking concept into a defined estimate and budget. The change log records the smaller Live Parking Monitoring boundary, the four-person staffing baseline, consolidated estimate totals, and Session 11 budget expansions so reviewers can see what shifted and why.</p>
+        <h2>What Sprint 2 changed</h2>
+        <p>Sprint 2 turns the broader parking concept into a defined estimate and budget. Date: October 5, 2026. Each entry says what changed, why, and which documents feel it.</p>
+        <h3>1. A smaller scope for the estimate</h3>
+        <p><strong>What changed.</strong> The estimate covers six Live Parking Monitoring stories, 32 story points. Departure reports, future-availability predictions, and the full Sprint 1 prototype stay outside this slice.</p>
+        <p><strong>Why.</strong> The estimate needed a boundary someone can check.</p>
+        <p><strong>Affects.</strong> Business case, estimation appendix, budget, and the backlog.</p>
+        <h3>2. One staffing and camera baseline</h3>
+        <p><strong>What changed.</strong> Four people at 20 hours a week replace the worksheet’s five people at 30 hours. The 10–15 lot, 60-camera concept is future expansion. An existing occupancy service supplies data. Camera installation and new model training are excluded.</p>
+        <p><strong>Why.</strong> Two different team sizes were producing two different schedules.</p>
+        <p><strong>Affects.</strong> Schedule, integration assumptions, and cost.</p>
+        <h3>3. Estimates consolidated without changing the totals</h3>
+        <p><strong>What changed.</strong> Function points and story points give 340–680 hours, with 538 expected. At the assumed $60 an hour, labor is $20,400–$40,800, expected $32,280. The slice name is standardized. The integration lines add to 38 hours, and the worksheets used 40. The remaining 2 hours are called unallocated. They were not pushed into a line item.</p>
+        <p><strong>Why.</strong> Reviewers were seeing more than one total for the same slice.</p>
+        <p><strong>Affects.</strong> Estimation appendix and the cost summaries.</p>
+        <h3>4. Budget expanded using the Session 11 format</h3>
+        <p><strong>What changed.</strong> The one-pager now has assumption owners, monthly staffing, non-labor cost, annual operations, and separate reserves. The illustrative build request is $35,469: $32,280 labor + $500 services + $1,000 contingency + $1,689 management reserve. Annual operations stay a $6,000 assumption. The $33,780 cost baseline is proposed. It is not approved.</p>
+        <p><strong>Why.</strong> A labor total alone was not an approval request.</p>
+        <p><strong>Affects.</strong> Budget, and any later update of the business case or ROI.</p>
+        <h3>5. Financial assumptions kept separate from evidence</h3>
+        <p><strong>What changed.</strong> Prices, customer counts, service allowances, and risk probabilities stay labeled as scenarios. The ROI page uses $32,280 of development labor plus $6,000 of annual operations. It excludes the new $500 build allowance and the reserves.</p>
+        <p><strong>Why.</strong> Quoting that ROI as the return on $35,469 would mix two different cost boundaries.</p>
+        <p><strong>Affects.</strong> How the ROI page may be presented. The recommendation stays “validate,” not “build the commercial system.”</p>
+        <h3>6. Version history</h3>
+        <p>September 29: original estimate. October 1: estimation worksheets published on the portal. October 5: consolidated documents and the Session 11 budget revision. Earlier Sprint 1 documents stay the historical record. Data access, manager requirements, operating costs, and paying demand are still open. A change in those inputs can change this budget.</p>
       </section>
 
       <section class="pdf-panel" id="change-log-pdf" aria-label="Change Log PDF">
