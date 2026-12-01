@@ -1181,6 +1181,44 @@ table caption {
   background: var(--panel);
 }
 
+.phone-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.75rem;
+  margin: 0.25rem 0 0;
+}
+
+.phone-card {
+  margin: 0;
+}
+
+.phone-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 1.75rem;
+  background: transparent;
+}
+
+.phone-card figcaption {
+  margin: 0.75rem 0 0;
+  text-align: center;
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.phone-card figcaption strong {
+  display: block;
+  margin-bottom: 0.15rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
 .presenter-strip {
   margin: 0 0 1.25rem;
   padding: 0.9rem 1rem;
@@ -1223,11 +1261,13 @@ table caption {
   .funnel,
   .lanes,
   .tile-grid { grid-template-columns: 1fr; }
+  .phone-grid,
   .metric-grid,
   .journey { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 560px) {
+  .phone-grid,
   .metric-grid,
   .journey { grid-template-columns: 1fr; }
 }
