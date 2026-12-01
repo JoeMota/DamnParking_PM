@@ -21,6 +21,7 @@
       <li><a href="/sprint3/index.html">Sprint 3</a></li>
       <li><a href="/sprint4/index.html">Sprint 4</a></li>
       <li><a href="/sprint5/index.html">Sprint 5</a></li>
+      <li><a href="/price/index.html">Price</a></li>
     </ul>
   </nav>
 
@@ -28,10 +29,13 @@
     <div class="container">
       <p class="eyebrow">Sprint 05 · <span class="status-pill">Live</span></p>
       <h1>Mobile user journey</h1>
-      <p class="lede">Five screens. Possible UI, not a shipped app. Sprint 2 cost unchanged.</p>
+      <p class="lede">Two flows. Find a space, then pass it on. Possible UI, not a shipped app.</p>
       <ul class="subnav">
+        <li><button type="button" class="subnav-present" data-present="journey">Present</button></li>
         <li><a href="#overview">Overview</a></li>
-        <li><a href="#journey">Five screens</a></li>
+        <li><a href="#flowchart">Both paths</a></li>
+        <li><a href="#find">Find a space</a></li>
+        <li><a href="#share">Pass it on</a></li>
         <li><a href="#feedback">What feedback changed</a></li>
         <li><a href="/sprint5/change-log.html">Change Log</a></li>
         <li><a href="#contributions">Contributions &amp; AI</a></li>
@@ -43,8 +47,14 @@
   <main class="page-main">
     <div class="container">
       <section class="section" id="overview" style="padding-top:2rem">
-        <figure class="figure" id="journey">
-          <figcaption>Figure 6. Damn Parking mobile user journey, Figma</figcaption>
+        <figure class="figure" id="flowchart">
+          <figcaption>Figure 6. Both paths on one flowchart</figcaption>
+          <img class="flow-shot" src="/assets/img/sprint5/both-flows.png" alt="Flowchart of both Damn Parking paths. Login and signup lead to two available-spot screens, a car grid and a lot camera, and both end on notify others about a free spot." width="1124" height="1544" />
+          <p class="muted" style="margin:0.8rem 0 0">Login splits into two ways to see Mike Loya: the spot list, and the lot camera. Both end on notify. The Figma screens drop the named banner from this drawing.</p>
+        </figure>
+
+        <figure class="figure" id="find">
+          <figcaption>Figure 7. Flow 1, find a space. Figma</figcaption>
           <div class="phone-grid">
             <figure class="phone-card">
               <img src="/assets/img/sprint5/screen-01-login.png" alt="Log in screen. Damn Parking. A little less damn. Username and password." width="393" height="852" />
@@ -62,6 +72,12 @@
               <img src="/assets/img/sprint5/screen-04-lot.png" alt="See the lot. Camera view of parking bays, labeled as an illustrative image." width="393" height="852" />
               <figcaption><strong>4 · See the lot</strong>Illustration, not a live feed.</figcaption>
             </figure>
+          </div>
+        </figure>
+
+        <figure class="figure" id="share">
+          <figcaption>Figure 8. Flow 2, pass it on. Figma</figcaption>
+          <div class="phone-solo">
             <figure class="phone-card">
               <img src="/assets/img/sprint5/screen-05-share.png" alt="Heading out? Pass it on. Share open spot at Mike Loya, space A2." width="393" height="852" />
               <figcaption><strong>5 · Pass it on</strong>Lot and space number. No driver name.</figcaption>
@@ -69,6 +85,7 @@
           </div>
           <p style="margin:1.25rem 0 0">
             <a class="pdf-link" href="https://www.figma.com/design/EmBH1LWbcRI2ihnT4WalMS/DamnParking------Mobile-user-journey?node-id=1-197&amp;t=AVjUGZNon7R7vavz-0">Open the Figma file</a>
+            <a class="pdf-link" href="https://www.figma.com/site/i8OANhgDOZNNSEn34ffWm1/DamnParking-?node-id=0-1">Open the Figma site</a>
           </p>
         </figure>
 
@@ -166,5 +183,6 @@
     </div>
   </footer>
   <script src="/assets/js/site.js"></script>
+  <script src="/assets/js/present.js"></script>
 </body>
 </html>
