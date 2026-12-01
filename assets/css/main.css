@@ -930,7 +930,34 @@ tr:hover td { background: rgba(0, 0, 0, 0.02); }
   color: var(--muted);
 }
 
-/* —— Presenter briefs —— */
+/* —— Sprint overviews —— */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+  margin: 0 0 1.35rem;
+}
+
+.split > div,
+.note-card {
+  background: var(--panel);
+  border-radius: 0.85rem;
+  padding: 1.05rem 1.15rem 1.1rem;
+}
+
+.ticks {
+  margin: 0.15rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.ticks li {
+  margin: 0.38rem 0;
+  font-size: 0.98rem;
+  line-height: 1.35;
+}
+
+.ticks li::marker { color: var(--accent); }
+
 .brief-kicker {
   font-size: 0.72rem;
   font-weight: 600;
@@ -1191,6 +1218,7 @@ table caption {
 .story { min-height: 0; padding: 4.25rem 1.5rem; }
 
 @media (max-width: 900px) {
+  .split,
   .take-grid,
   .funnel,
   .lanes,

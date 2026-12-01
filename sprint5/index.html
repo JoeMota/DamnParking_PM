@@ -28,9 +28,9 @@
     <div class="container">
       <p class="eyebrow">Sprint 05 · <span class="status-pill">Live</span></p>
       <h1>Mobile user journey</h1>
-      <p class="lede">Sketches, classmate notes, then a Figma phone flow. It is a possible interface for the charter, not a finished app, and it does not change the Sprint 2 cost.</p>
+      <p class="lede">Five screens. Possible UI, not a shipped app. Sprint 2 cost unchanged.</p>
       <ul class="subnav">
-        <li><a href="#brief">Presenter brief</a></li>
+        <li><a href="#overview">Overview</a></li>
         <li><a href="#journey">Five screens</a></li>
         <li><a href="#feedback">What feedback changed</a></li>
         <li><a href="/sprint5/change-log.html">Change Log</a></li>
@@ -42,46 +42,7 @@
 
   <main class="page-main">
     <div class="container">
-      <section class="section" id="brief" style="padding-top:2rem">
-        <p class="brief-kicker">Presenter brief</p>
-        <h2>Say this first</h2>
-        <p class="say-line">A driver signs in, sees which UTEP lot still has space, checks the camera if they want, and can pass their own stall on when they leave.</p>
-        <p class="brief-help">Walk the five phones from left to right. Then say what we refused to draw: a named person leaving a stall, a payment screen, and a promise that the app is built. The Sprint 4 quality targets still apply to any count this UI would show.</p>
-
-        <h3>Key takeaways</h3>
-        <div class="take-grid">
-          <article class="take">
-            <span class="take-kicker">What shipped to this page</span>
-            <h3>Five screens, one job</h3>
-            <p>Log in, create an account, find a space on the map, look at the lot camera, and share the stall you are leaving. Mike Loya is the example lot. The map marks 4 open.</p>
-          </article>
-          <article class="take">
-            <span class="take-kicker">How we got there</span>
-            <h3>Sketch, then critique, then Figma</h3>
-            <p>Hand sketches were fast to redo. Classmates told us what they noticed first. Those notes shaped the mockups. The earlier paper flow is not the design we are presenting.</p>
-          </article>
-          <article class="take">
-            <span class="take-kicker">Label it honestly</span>
-            <h3>Possible UI, not a product</h3>
-            <p>The camera frame is marked as an illustrative image. Nothing here is a live feed, a tested model, or a deployed app.</p>
-          </article>
-          <article class="take">
-            <span class="take-kicker">Money and scope</span>
-            <h3>Sprint 2 numbers still stand</h3>
-            <p>Sharing a departure was already in the charter and outside the six-story estimate. We drew it so people could see the flow. We did not reopen the 538 hours or the $35,469 request.</p>
-          </article>
-          <article class="take">
-            <span class="take-kicker">Privacy</span>
-            <h3>The stall opens. The driver stays unnamed.</h3>
-            <p>Classmates rejected a banner that named who was leaving. The Figma screen says “Heading out? Pass it on.” and asks only for the lot and the space number.</p>
-          </article>
-          <article class="take">
-            <span class="take-kicker">Change log</span>
-            <h3>The record of what moved</h3>
-            <p>Each entry says what changed, why, and which earlier documents it touches. Scope and the Sprint 2 dollars are the documents it leaves alone. The retrospective is not on this portal.</p>
-          </article>
-        </div>
-
+      <section class="section" id="overview" style="padding-top:2rem">
         <figure class="figure" id="journey">
           <figcaption>Figure 6. Damn Parking mobile user journey, Figma</figcaption>
           <img
@@ -92,16 +53,35 @@
             height="900"
           />
           <ol class="journey" style="margin-top:0.9rem">
-            <li><strong>1 · Log in</strong>Username and password. New drivers go to create an account.</li>
-            <li><strong>2 · Sign up</strong>Email, username, and a password of at least 8 characters.</li>
-            <li><strong>3 · Find a space</strong>Search UTEP parking. Mike Loya, near Schuster, shows 4 open. Map or camera.</li>
-            <li><strong>4 · See the lot</strong>A fixed camera view of the bays, labeled as an illustration, not a live feed.</li>
-            <li><strong>5 · Pass it on</strong>Lot, space number, optional location, then share the open spot.</li>
+            <li><strong>1 · Log in</strong>Username and password.</li>
+            <li><strong>2 · Sign up</strong>Email, username, password of 8+ characters.</li>
+            <li><strong>3 · Find a space</strong>Mike Loya, near Schuster, 4 open.</li>
+            <li><strong>4 · See the lot</strong>Illustration, not a live feed.</li>
+            <li><strong>5 · Pass it on</strong>Lot and space number. No driver name.</li>
           </ol>
           <p style="margin:1rem 0 0">
             <a class="pdf-link" href="https://www.figma.com/design/EmBH1LWbcRI2ihnT4WalMS/DamnParking------Mobile-user-journey?node-id=1-197&amp;t=AVjUGZNon7R7vavz-0">Open the Figma file</a>
           </p>
         </figure>
+
+        <div class="split">
+          <div>
+            <p class="brief-kicker">What we did</p>
+            <ul class="ticks">
+              <li>Sketched, took classmate notes, then drew the five screens in Figma.</li>
+              <li>Used Mike Loya and a “4 open” count.</li>
+              <li>Labeled it a possible UI. The camera frame is an illustration.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="brief-kicker">Why</p>
+            <ul class="ticks">
+              <li>Classmates wanted a map and a way forward on each screen.</li>
+              <li>A banner that names who left was rejected.</li>
+              <li>Departure sharing was already in the charter and outside the 538 hours.</li>
+            </ul>
+          </div>
+        </div>
 
         <div class="table-wrap" id="feedback">
           <table>
@@ -134,31 +114,13 @@
           </table>
         </div>
 
-        <div class="table-wrap">
-          <table>
-            <caption>Table 9. What Sprint 5 did, and what it left in place</caption>
-            <thead>
-              <tr><th>We did this</th><th>We did not do this</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Published the phone journey: account, map, camera, and a departure share.</td>
-                <td>Ship an app, connect a live camera, or prove the Sprint 4 accuracy target.</td>
-              </tr>
-              <tr>
-                <td>Used Mike Loya and a Schuster-area lot as the concrete example.</td>
-                <td>Claim campus-wide coverage. Sprint 3 already flagged thin coverage as untested.</td>
-              </tr>
-              <tr>
-                <td>Kept departure sharing visible because the charter included it.</td>
-                <td>Fold that story into the 538-hour estimate or the $35,469 request.</td>
-              </tr>
-              <tr>
-                <td>Kept the city, cars, and lot on the home page as a visualization.</td>
-                <td>Add a Demo tab, publish a sprint retrospective, or change the Sprint 4 targets.</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="note-card">
+          <p class="brief-kicker">Left alone</p>
+          <ul class="ticks">
+            <li>No shipped app, live camera, or proof of the Sprint 4 accuracy target.</li>
+            <li>No change to the 538 hours, the $35,469 request, or the Sprint 4 targets.</li>
+            <li>No Demo tab. No sprint retrospective on this portal. Subscriptions are not on these five screens.</li>
+          </ul>
         </div>
       </section>
 
@@ -192,7 +154,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">Damn Parking</div>
-      <p class="footer-meta"><a href="/index.html">Home</a> · Sprint 5 brief · <a href="https://www.figma.com/design/EmBH1LWbcRI2ihnT4WalMS/DamnParking------Mobile-user-journey?node-id=1-197&amp;t=AVjUGZNon7R7vavz-0">Figma</a></p>
+      <p class="footer-meta"><a href="/index.html">Home</a> · Sprint 5 overview · <a href="https://www.figma.com/design/EmBH1LWbcRI2ihnT4WalMS/DamnParking------Mobile-user-journey?node-id=1-197&amp;t=AVjUGZNon7R7vavz-0">Figma</a></p>
     </div>
   </footer>
   <script src="/assets/js/site.js"></script>

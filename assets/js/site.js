@@ -43,12 +43,23 @@
     } catch (_) { /* ignore */ }
   });
 
-  document.querySelectorAll('.subnav a').forEach((a) => {
-    try {
-      const href = normalizePath(new URL(a.href).pathname);
-      if (href === path) {
-        a.setAttribute('aria-current', 'page');
-      }
-    } catch (_) { /* ignore */ }
-  });
+  function markSubnav() {
+    const currentHash = location.hash || '#overview';
+    document.querySelectorAll('.subnav a').forEach((a) => {
+      a.removeAttribute('aria-current');
+      try {
+        const url = new URL(a.href);
+        const href = normalizePath(url.pathname);
+        if (href !== path) return;
+        if (url.hash) {
+          if (url.hash === currentHash) a.setAttribute('aria-current', 'page');
+        } else if (!location.hash) {
+          a.setAttribute('aria-current', 'page');
+        }
+      } catch (_) { /* ignore */ }
+    });
+  }
+
+  markSubnav();
+  window.addEventListener('hashchange', markSubnav);
 })();

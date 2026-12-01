@@ -28,9 +28,9 @@
     <div class="container">
       <p class="eyebrow">Sprint 02 · <span class="status-pill">Live</span></p>
       <h1>Estimation and business case</h1>
-      <p class="lede">We priced one slice, Live Parking Monitoring, and recommended more validation before anyone builds it. These hours are a plan, not time we already spent.</p>
+      <p class="lede">Six stories. 538 expected hours. A plan, not money already spent.</p>
       <ul class="subnav">
-        <li><a href="#brief">Presenter brief</a></li>
+        <li><a href="#overview">Overview</a></li>
         <li><a href="/sprint2/business-case.html">Business Case</a></li>
         <li><a href="/sprint2/estimation.html">Estimation</a></li>
         <li><a href="/sprint2/budget.html">Budget One Pager</a></li>
@@ -43,44 +43,31 @@
 
   <main class="page-main">
     <div class="container">
-      <section class="section" id="brief" style="padding-top:2rem">
-        <p class="brief-kicker">Presenter brief</p>
-        <h2>Say this first</h2>
-        <p class="say-line">The slice we estimated is six stories and about 538 team hours. That is a classroom plan at $60 an hour, not an approved budget and not a forecast that anyone will pay.</p>
-        <p class="brief-help">We kept the Sprint 1 charter as the outer fence, then estimated a smaller slice that assumes an occupancy feed already exists. Camera installation, a new vision model, payments, reservations, and enforcement stay out.</p>
+      <section class="section" id="overview" style="padding-top:2rem">
+        <div class="metric-grid">
+          <article class="metric"><span>Expected effort</span><strong>538 h</strong><p>Range 340–680 team hours.</p></article>
+          <article class="metric"><span>Build request</span><strong>$35,469</strong><p>Not approved. Not spent.</p></article>
+          <article class="metric"><span>Break even</span><strong>16</strong><p>Accounts at $200/month, on paper.</p></article>
+          <article class="metric"><span>Stories</span><strong>6</strong><p>32 points. Must, Should, and Could.</p></article>
+        </div>
 
-        <h3>Key takeaways</h3>
-        <div class="take-grid">
-          <article class="take">
-            <span class="take-kicker">Business case</span>
-            <h3>Validate the slice. Don’t launch the network.</h3>
-            <p>Three options: keep circling, build the six-story slice, or fund a 10–15 lot camera launch. We recommend the middle option as a test, not a go-build decision.</p>
-          </article>
-          <article class="take">
-            <span class="take-kicker">Estimation</span>
-            <h3>Two methods, one shared guess</h3>
-            <p>Function points land at 340–640 hours. Story points land at 360–680. The middles differ by about 13%. Both use assumed rates and the same 40-hour integration allowance, so agreement is a cross-check, not proof.</p>
-          </article>
-          <article class="take">
-            <span class="take-kicker">Budget one pager</span>
-            <h3>The ask is $35,469 to build</h3>
-            <p>$32,280 labor, $500 tools, $1,000 contingency, and a $1,689 sponsor reserve. Running it is another $6,000 a year, assumed. None of that money is approved or spent.</p>
-          </article>
-          <article class="take">
-            <span class="take-kicker">ROI analysis</span>
-            <h3>Sixteen accounts to break even, on paper</h3>
-            <p>At $32,280 labor and $500 a month to operate, a $200 fee needs 16 paying operator accounts for a year. Five accounts loses about $26,280. Nobody has agreed to pay. Time saved is not counted as cash.</p>
-          </article>
-          <article class="take">
-            <span class="take-kicker">Change log</span>
-            <h3>Smaller scope, one staffing baseline</h3>
-            <p>Four people at 20 hours a week replaced a five-person, 30-hour worksheet. The 60-camera concept is future work. The ROI figure does not include the new reserves, so don’t quote it as the return on $35,469.</p>
-          </article>
-          <article class="take">
-            <span class="take-kicker">Starter and activity</span>
-            <h3>Comparables said stay small</h3>
-            <p>Damnlines, ParkNav, and BestParking all struggled with data and scale. We copied the lesson: use cameras you already have, and don’t expand lots before the first slice works.</p>
-          </article>
+        <div class="split">
+          <div>
+            <p class="brief-kicker">What we did</p>
+            <ul class="ticks">
+              <li>Priced one slice: Live Parking Monitoring.</li>
+              <li>Cross-checked function points and story points.</li>
+              <li>Recommended a validation test, not a camera launch.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="brief-kicker">Why</p>
+            <ul class="ticks">
+              <li>The charter was too big to price as one build.</li>
+              <li>Cameras, a new model, payments, and enforcement stay out.</li>
+              <li>Comparables struggled when they scaled data too early.</li>
+            </ul>
+          </div>
         </div>
 
         <figure class="figure">
@@ -92,7 +79,7 @@
             </div>
             <div class="range-labels"><span>340 h low</span><span>680 h high</span></div>
           </div>
-          <p class="muted" style="margin:0.9rem 0 0">PERT uses optimistic 340, most likely 552 from the story-point middle, and pessimistic 680. At 80 team hours a week that is 4.25 to 8.5 weeks, expected 6.73.</p>
+          <p class="muted" style="margin:0.9rem 0 0">PERT: 340 / 552 / 680. At 80 team hours a week, 4.25–8.5 weeks, expected 6.73.</p>
         </figure>
 
         <figure class="figure">
@@ -131,35 +118,30 @@
 
         <div class="table-wrap">
           <table>
-            <caption>Table 3. What each Sprint 2 packet is for</caption>
+            <caption>Table 3. Do not claim these</caption>
             <thead>
-              <tr><th>Packet</th><th>Number to remember</th><th>What not to claim</th></tr>
+              <tr><th>Packet</th><th>Leave this out</th></tr>
             </thead>
             <tbody>
               <tr>
                 <td><a href="/sprint2/business-case.html">Business case</a></td>
-                <td>Continue validation of the limited slice</td>
-                <td>That search time is already reduced</td>
+                <td>Search time is already reduced.</td>
               </tr>
               <tr>
-                <td><a href="/sprint2/estimation.html">Estimation appendix and worksheets</a></td>
-                <td>340–680 h, expected 538 h</td>
-                <td>That the rates were measured on this team</td>
+                <td><a href="/sprint2/estimation.html">Estimation</a></td>
+                <td>The rates were measured on this team.</td>
               </tr>
               <tr>
-                <td><a href="/sprint2/budget.html">Budget one pager</a></td>
-                <td>$35,469 build request, plus $6,000 a year</td>
-                <td>That a sponsor approved it</td>
+                <td><a href="/sprint2/budget.html">Budget</a></td>
+                <td>A sponsor approved the $35,469 or the $6,000 a year.</td>
               </tr>
               <tr>
-                <td><a href="/sprint2/roi.html">ROI analysis</a></td>
-                <td>16 accounts at $200/month to break even</td>
-                <td>That operators will buy, or that this is the return on the full request</td>
+                <td><a href="/sprint2/roi.html">ROI</a></td>
+                <td>Operators will pay, or this is the return on the full request.</td>
               </tr>
               <tr>
                 <td><a href="/sprint2/change-log.html">Change log</a></td>
-                <td>Four people × 20 h/week. Dated October 5, 2026</td>
-                <td>That departure reports and predictions are in the 538 hours</td>
+                <td>Departure reports are inside the 538 hours. Four people × 20 h/week. October 5, 2026.</td>
               </tr>
             </tbody>
           </table>
@@ -183,7 +165,7 @@
               </tr>
               <tr>
                 <td>Cursor</td>
-                <td>Later, when the PDFs were turned into the readable pages and the presenter brief</td>
+                <td>Later, when the PDFs were turned into the pages and this overview</td>
                 <td>Hours, dollars, and story points were copied from the October 5 documents. The draft did not recalculate the 538 hours, did not treat the ROI scenarios as demand, and did not move departure sharing into the slice.</td>
               </tr>
             </tbody>
@@ -233,7 +215,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">Damn Parking</div>
-      <p class="footer-meta"><a href="/index.html">Home</a> · Sprint 2 brief</p>
+      <p class="footer-meta"><a href="/index.html">Home</a> · Sprint 2 overview</p>
     </div>
   </footer>
   <script src="/assets/js/site.js"></script>

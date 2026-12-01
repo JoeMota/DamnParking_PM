@@ -2,7 +2,7 @@
 
 UTEP **CS 4390 / 5388 Software Project Management** deliverable: a public Living Project Portal for **Damn Parking**, a campus computer-vision concept that turns lot cameras into a live open-stall signal.
 
-This repository is the website source (static HTML/CSS/JS). The home page opens on the city, cars, and parking lot. That scene is a visualization, and the navigation has no Demo tab. Each sprint page opens with a presenter brief: the line to say, a figure, and a table. PDF packets stay on the document pages as the source record.
+This repository is the website source (static HTML/CSS/JS). The home page opens on the city, cars, and parking lot. That scene is a visualization, and the navigation has no Demo tab. Each sprint page opens with an overview: a figure and short points for what the team did and why. PDF packets stay on the document pages as the source record.
 
 ## Run locally
 
@@ -54,7 +54,7 @@ GitHub Actions (`.github/workflows/ci.yml`) runs the same checks on pull request
 | Sprint 3 | `sprint3/` |
 | Competitor Field Research | `sprint3/competitor-research.html` (+ PDF) |
 | Sprint 3 Change Log | `sprint3/change-log.html` (+ PDF) |
-| Sprint 4 | `sprint4/` (quality-target brief) |
+| Sprint 4 | `sprint4/` (quality-target overview) |
 | Sprint 5 | `sprint5/` (Figma mobile user journey) |
 | Sprint 5 Change Log | `sprint5/change-log.html` (+ PDF) |
 
